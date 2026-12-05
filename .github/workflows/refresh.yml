@@ -1,0 +1,46 @@
+# 刷新榜单数据
+# 每周一自动跑一次；也可以在 Actions 页手动点 Run workflow。
+# 只改 data.json 一个文件；抓取脚本在 scripts/fetch.mjs（Node 20，零依赖）。
+name: 刷新榜单数据
+
+on:
+  schedule:
+    - cron: '0 2 * * 1'  # 每周一 02:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 取出代码
+        uses: actions/checkout@v4
+
+      - name: 安装 Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 抓取最新榜单
+        run: node scripts/fetch.mjs
+        env:
+          REFRESH_TRIGGER: "${{ github.event_name == 'schedule' && 'scheduled' || 'manual' }}"
+
+      - name: 有变化才提交
+        run: |
+          if git diff --quiet -- data.json; then
+            echo "数据无变化，无需提交"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add data.json
+            git commit -m "自动刷新榜单数据 $(date -u +%Y-%m-%d)"
+            git push
+          fi
