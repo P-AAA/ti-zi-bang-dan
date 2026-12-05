@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-05T04:12:59.936Z",
+ "updatedAt": "2026-12-05T10:34:09.136Z",
  "autoRefreshEnabled": true,
  "providers": [
   {
@@ -1612,7 +1612,7 @@
    "group": "main",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-05T04:12:36.945Z",
+    "lastChecked": "2026-12-05T10:33:47.087Z",
     "note": "本次刷新读到 8 条"
    }
   },
@@ -1700,7 +1700,7 @@
    "group": "main",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-05T04:12:38.627Z",
+    "lastChecked": "2026-12-05T10:33:48.699Z",
     "note": "本次刷新读到 12 条"
    }
   },
@@ -1776,7 +1776,7 @@
    "group": "main",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-05T04:12:40.542Z",
+    "lastChecked": "2026-12-05T10:33:50.374Z",
     "note": "本次刷新读到 10 条"
    }
   },
@@ -1852,7 +1852,7 @@
    "group": "main",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-05T04:12:42.284Z",
+    "lastChecked": "2026-12-05T10:33:52.080Z",
     "note": "本次刷新读到 10 条"
    }
   },
@@ -1982,7 +1982,7 @@
    "group": "other",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-05T04:12:44.007Z",
+    "lastChecked": "2026-12-05T10:33:53.677Z",
     "note": "本次刷新读到 19 条"
    }
   },
@@ -2076,7 +2076,7 @@
    "group": "other",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-05T04:12:45.677Z",
+    "lastChecked": "2026-12-05T10:33:55.275Z",
     "note": "本次刷新读到 13 条"
    }
   },
@@ -2110,7 +2110,7 @@
    "group": "other",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-05T04:12:47.591Z",
+    "lastChecked": "2026-12-05T10:33:57.059Z",
     "note": "仙路湾评测页已读，仙路湾一条已按评测页核对"
    }
   },
@@ -2198,7 +2198,7 @@
    "group": "other",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-05T04:12:49.298Z",
+    "lastChecked": "2026-12-05T10:33:58.740Z",
     "note": "本次刷新读到 12 条"
    }
   },
@@ -2286,7 +2286,7 @@
    "group": "main",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-05T04:12:51.309Z",
+    "lastChecked": "2026-12-05T10:34:00.340Z",
     "note": "本次刷新读到 12 条"
    }
   },
@@ -2476,7 +2476,7 @@
    "group": "main",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-05T04:12:53.015Z",
+    "lastChecked": "2026-12-05T10:34:02.248Z",
     "note": "本次刷新读到 29 条"
    }
   },
@@ -2588,7 +2588,7 @@
    "group": "other",
    "status": {
     "ok": false,
-    "lastChecked": "2026-12-05T04:12:54.685Z",
+    "lastChecked": "2026-12-05T10:34:03.813Z",
     "note": "索引页仅列出 9 个评测链接，少于已收录数，解析不完整，未写回，旧数据保留"
    }
   },
@@ -2724,7 +2724,7 @@
    "group": "other",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-05T04:12:56.593Z",
+    "lastChecked": "2026-12-05T10:34:05.700Z",
     "note": "本次刷新读到 20 条"
    }
   },
@@ -2830,12 +2830,19 @@
    "group": "other",
    "status": {
     "ok": false,
-    "lastChecked": "2026-12-05T04:12:58.434Z",
+    "lastChecked": "2026-12-05T10:34:07.634Z",
     "note": "该站返回停放页，全文无榜单内容，已跳过，旧数据保留"
    }
   }
  ],
  "refreshLog": [
+  {
+   "id": 9,
+   "createdAt": "2026-12-05T10:34:09.136Z",
+   "trigger": "manual",
+   "status": "success",
+   "note": "本次刷新读到 11/13 个来源；无价格变动；综合分重算 0 家、保留 27 家；未写回：mofa：仅读到 9 个评测链接，解析不完整，未写回；jichangcn：停放页、无榜单内容，跳过，旧数据保留；榜单中有但本站未收录的供应商（仅记录，未自动入库）：WgetCloud（机场通天梯榜 #9，未收录）；Nexitally（机场通天梯榜 #12，未收录）；大佬云（机场推荐 76 家 #5，未收录）；跨界云（机场推荐 76 家 #9，未收录）；CyberGuard（机场推荐 111 家 #3，未收录）；龙猫云（机场推荐 111 家 #5，未收录）"
+  },
   {
    "id": 8,
    "createdAt": "2026-12-05T04:12:59.936Z",
