@@ -158,6 +158,8 @@
         <li><b>住宅IP</b>：只显示带住宅 / 原生 IP 标记的供应商，按综合分排。</li>
         <li><b>AI</b>：只显示资料里提到 AI / ChatGPT / Claude 解锁的供应商，按综合分排。</li>
         <li><b>月付榜 / 季度榜 / 年度榜</b>：只显示有对应周期档的供应商；月付榜按月付价排，季付、年付榜按综合分排。</li>
+        ${(activeTag === 'asia' || activeTag === 'europe' || activeTag === 'americas') ? `<div>${REGION_NAME[activeTag]}节点：${esc(regionPlaces(p, activeTag).join('、'))}</div>` : ''}
+        <li><b>亚洲榜 / 欧洲榜 / 美洲榜</b>：只显示在地区字段里写了该地区节点的供应商，按综合分排；没有综合分的排在最后，显示为未评分；大洋洲、非洲暂无数据（没有供应商写了那边的节点）。</li>
       </ul>
       <h3>来源榜单的方法与偏见</h3>
       <div id="sourceTableWrap"></div>
@@ -3104,6 +3106,18 @@ const TAGS = [
   ['safe', '安全'], ['residential', '住宅IP'], ['ai', 'AI'],
 ];
 const CYCLE_TAGS = [['monthly', '月付榜'], ['quarterly', '季度榜'], ['yearly', '年度榜']];
+  const REGION_TAGS = [['asia', '亚洲榜'], ['europe', '欧洲榜'], ['americas', '美洲榜']];
+const REGION_PLACES = {
+  asia: ['香港', '台湾', '日本', '新加坡', '韩国', '马来西亚', '菲律宾', '土耳其', '越南', '泰国', '印度尼西亚'],
+  europe: ['英国', '法国', '德国', '荷兰', '瑞士', '瑞典', '挪威', '芬兰', '西班牙', '意大利'],
+  americas: ['美国', '加拿大', '墨西哥', '巴西', '阿根廷', '智利'],
+};
+const REGION_NAME = { asia: '亚洲', europe: '欧洲', americas: '美洲' };
+// 把“港台日新”这种简称展开成全名，再按地名表匹配；土耳其计入亚洲
+function regionPlaces(p, region) {
+  const text = (p.regions || '').replace(/港台日新/g, '香港台湾日本新加坡');
+  return REGION_PLACES[region].filter((place) => text.includes(place));
+}
 
 function tagFilter(list, tag) {
   const arr = list.slice();
@@ -3120,6 +3134,18 @@ function tagFilter(list, tag) {
     case 'monthly': return arr.filter((p) => p.hasMonthly).sort(byPrice);
     case 'quarterly': return arr.filter((p) => p.hasQuarterly).sort(byComp);
     case 'yearly': return arr.filter((p) => p.hasYearly).sort(byComp);
+      case 'asia': case 'europe': case 'americas': {
+  const seen = new Set();
+  const out = [];
+  for (const p of arr) {
+    if (!regionPlaces(p, tag).length) continue;
+    const key = p.name.replace(/\s+/g, '');
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(p);
+  }
+  return out.sort(byComp);
+}
     default: return arr.sort(byComp);
   }
 }
@@ -3127,7 +3153,7 @@ function tagFilter(list, tag) {
 function tagCounts() {
   const all = DATA.providers;
   const c = {};
-  for (const [k] of [...TAGS, ...CYCLE_TAGS]) c[k] = tagFilter(all, k).length;
+  for (const [k] of [...TAGS, ...CYCLE_TAGS, ...REGION_TAGS]) c[k] = tagFilter(all, k).length;
   return c;
 }
 
@@ -3171,7 +3197,7 @@ function renderTags() {
   row.style.display = 'flex';
   const counts = tagCounts();
   const tagBtn = ([k, label]) => `<span class="tag ${activeTag === k ? 'active' : ''}" data-tag="${k}">${label} ${counts[k]}</span>`;
-  row.innerHTML = TAGS.map(tagBtn).join('') + '<span class="tag-sep"></span>' + CYCLE_TAGS.map(tagBtn).join('');
+  row.innerHTML = TAGS.map(tagBtn).join('') + '<span class="tag-sep"></span>' + CYCLE_TAGS.map(tagBtn).join('');+ '<span class="tag-sep"></span>' + REGION_TAGS.map(tagBtn).join('')
   row.querySelectorAll('[data-tag]').forEach((el) => {
     el.addEventListener('click', () => { activeTag = el.dataset.tag; renderTags(); renderBoard(); });
   });
@@ -3216,8 +3242,10 @@ function renderBoard() {
   const board = $('board');
   if (view.type === 'composite') {
     const list = tagFilter(DATA.providers, activeTag);
-    const label = [...TAGS, ...CYCLE_TAGS].find(([k]) => k === activeTag)[1];
-    head.innerHTML = `<h2>综合榜 · ${label}（${list.length} 家）</h2><p>按${label === '全部' ? '综合分' : label}排序；综合分 = 上榜分 50 + 运营分 15 + 性价比分 15 + 安全分 20。卡片里的“来源链接”指向收录该家的榜单页（不是官网）。</p>`;
+    const label = [...TAGS, ...CYCLE_TAGS, ...REGION_TAGS].find(([k]) => k === activeTag)[1];
+    const isRegion = REGION_TAGS.some(([k]) => k === activeTag);
+const sortLabel = (label === '全部' || isRegion) ? '综合分' : label;
+head.innerHTML = `<h2>综合榜 · ${label}（${list.length} 家）</h2><p>按${sortLabel}排序；综合分 = 上榜分 50 + 运营分 15 + 性价比分 15 + 安全分 20。卡片里的“来源链接”指向收录该家的榜单页（不是官网）。${isRegion ? '没有综合分的排在最后，显示为未评分。' : ''}</p>`;
     board.innerHTML = list.length ? list.map((p, i) => providerCard(p, i + 1)).join('') : '<div class="empty">这个标签下暂无供应商</div>';
   } else {
     const s = DATA.sourceRankings.find((x) => x.sourceKey === view.sourceKey);
