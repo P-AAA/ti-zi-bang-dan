@@ -1,0 +1,2889 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-05T03:01:12.306Z",
+ "autoRefreshEnabled": true,
+ "providers": [
+  {
+   "allAppearances": [
+    {
+     "rank": 5,
+     "score": 8.6,
+     "sourceName": "机场X榜单"
+    },
+    {
+     "rank": 1,
+     "score": 9.3,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 1,
+     "score": 9.9,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 1,
+     "score": 9.5,
+     "sourceName": "机场推荐 111 家"
+    },
+    {
+     "rank": 8,
+     "score": null,
+     "sourceName": "机场推荐·住宅/家宽指南"
+    },
+    {
+     "rank": 9,
+     "score": 8.5,
+     "sourceName": "Clash机场排行榜"
+    }
+   ],
+   "bestFor": "低门槛新用户、AI与流媒体用户、需要多流量档位的用户；备用不限时包",
+   "category": "general",
+   "compositeScore": 84.8,
+   "cons": "美国节点速度明显偏低（实测约320Mbps），德国等小众地区节点测试未跑出速度；晚高峰稳定性评分在收录品牌中偏低；退款与客服资料尚不完整",
+   "devices": "不限",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": true,
+   "id": 1,
+   "ipIntro": "企业级原生商宽落地；AI与流媒体实测可用",
+   "lineType": "企业级内网专线",
+   "listAppearances": [
+    {
+     "rank": 5,
+     "score": 8.6,
+     "sourceName": "机场X榜单"
+    },
+    {
+     "rank": 1,
+     "score": 9.3,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 1,
+     "score": 9.9,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 1,
+     "score": 9.5,
+     "sourceName": "机场推荐 111 家"
+    }
+   ],
+   "name": "星岛梦",
+   "perGb": 0.17,
+   "priceCny": 25,
+   "priceText": "月付¥25/月 150GB；年付小包¥96/年折合¥8/月 60GB；另有永久不限时包100GB ¥100起",
+   "pros": "2020年开业、运营约6年，跑路风险相对较低；套餐结构丰富：年付小包、四档月付、三档永久流量包；覆盖12个地区，港日新台节点速度较好；ChatGPT、Claude、Gemini与主流流媒体实测可用",
+   "rankReason": "在 4 个外部榜单上榜（最佳名次第 1）；运营约 6 年；主打档 ¥25/月 150GB；约 ¥0.17/GB；注意：风险等级低（机场X实测）；运营约6年",
+   "refund": "退款与客服资料尚不完整（机场X原文）",
+   "regions": "香港、日本、新加坡、台湾、美国、英国、法国、马来西亚、德国、菲律宾、土耳其、巴西（12个地区）",
+   "residential": 0,
+   "riskNote": "风险等级低（机场X实测）；运营约6年",
+   "safetyScore": 17,
+   "sourceDate": "2026-10-02 更新",
+   "sourceName": "机场X榜单",
+   "sourceUrl": "https://jichangx.co/airport/",
+   "tags": [
+    "低风险",
+    "老牌",
+    "年付小包"
+   ],
+   "trafficGb": 150,
+   "yearsActive": 6
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 1,
+     "score": 9.4,
+     "sourceName": "机场X榜单"
+    },
+    {
+     "rank": 5,
+     "score": 8.4,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 7,
+     "score": 9.3,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 2,
+     "score": 9.5,
+     "sourceName": "机场推荐 111 家"
+    },
+    {
+     "rank": 11,
+     "score": null,
+     "sourceName": "机场推荐·住宅/家宽指南"
+    },
+    {
+     "rank": 7,
+     "score": 8.9,
+     "sourceName": "月付机场推荐榜"
+    },
+    {
+     "rank": 8,
+     "score": 8.4,
+     "sourceName": "Clash机场排行榜"
+    },
+    {
+     "rank": 1,
+     "score": null,
+     "sourceName": "机长CN机场推荐清单"
+    }
+   ],
+   "bestFor": "三网用户、日常与AI用户、大流量用户",
+   "category": "general",
+   "compositeScore": 70.3,
+   "cons": "中转档在晚高峰有可感知的速度波动，专线节点不受影响；不限时套餐流量用完需补充购买；香港节点不支持主流AI服务，用AI需切换美国、日本或新加坡节点",
+   "devices": "不限",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": true,
+   "id": 2,
+   "ipIntro": "AI与流媒体全解锁实测；三网入口优化",
+   "lineType": "三网优化 / IEPL专线",
+   "listAppearances": [
+    {
+     "rank": 1,
+     "score": 9.4,
+     "sourceName": "机场X榜单"
+    },
+    {
+     "rank": 5,
+     "score": 8.4,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 7,
+     "score": 9.3,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 2,
+     "score": 9.5,
+     "sourceName": "机场推荐 111 家"
+    }
+   ],
+   "name": "二猫云",
+   "perGb": 0.15,
+   "priceCny": 20,
+   "priceText": "月付¥20/月 130GB；年付小包¥89/年折合¥7.42/月 60GB；不限时套餐¥99/100GB",
+   "pros": "三网入口优化，联通、电信、移动体验一致；主打¥20/月130GB，套餐从年付小包到850GB梯度完整；Claude、Claude Code、ChatGPT、Codex、Gemini实测全部可用；不限设备，自研客户端开箱即用",
+   "rankReason": "在 4 个外部榜单上榜（最佳名次第 1）；运营约 4 年；主打档 ¥20/月 130GB；约 ¥0.15/GB；注意：风险等级低；机场X长期合作推广品牌、固定置顶",
+   "refund": "页面未写退款条款",
+   "regions": "香港、台湾、日本、新加坡、美国、德国",
+   "residential": 0,
+   "riskNote": "风险等级低；机场X长期合作推广品牌、固定置顶",
+   "safetyScore": 14,
+   "sourceDate": "2026-10-02 更新",
+   "sourceName": "机场X榜单",
+   "sourceUrl": "https://jichangx.co/airport/",
+   "tags": [
+    "三网优化",
+    "AI全解锁",
+    "不限设备"
+   ],
+   "trafficGb": 130,
+   "yearsActive": 4
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 2,
+     "score": 9.2,
+     "sourceName": "机场X榜单"
+    },
+    {
+     "rank": 7,
+     "score": 8,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 10,
+     "score": 9,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 6,
+     "score": 8.6,
+     "sourceName": "机场推荐 111 家"
+    },
+    {
+     "rank": 3,
+     "score": null,
+     "sourceName": "机场推荐·住宅/家宽指南"
+    },
+    {
+     "rank": 8,
+     "score": 8.7,
+     "sourceName": "月付机场推荐榜"
+    },
+    {
+     "rank": 6,
+     "score": 8.5,
+     "sourceName": "Clash机场排行榜"
+    },
+    {
+     "rank": 2,
+     "score": null,
+     "sourceName": "机长CN机场推荐清单"
+    }
+   ],
+   "bestFor": "要专线又想控价的用户、需要自研客户端的新手",
+   "category": "general",
+   "compositeScore": 49.3,
+   "cons": "AI可用性官方未做统一实测，AI刚需用户需要自行验证；新人优惠不明确，具体节点数量官方未公开；没有一次性买断的不限时流量包",
+   "devices": "不限",
+   "hasMonthly": true,
+   "hasQuarterly": true,
+   "hasYearly": true,
+   "id": 3,
+   "ipIntro": "VLESS + IEPL专线；AI为官方标注、未统一实测",
+   "lineType": "IEPL专线",
+   "listAppearances": [
+    {
+     "rank": 2,
+     "score": 9.2,
+     "sourceName": "机场X榜单"
+    },
+    {
+     "rank": 7,
+     "score": 8,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 10,
+     "score": 9,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 6,
+     "score": 8.6,
+     "sourceName": "机场推荐 111 家"
+    }
+   ],
+   "name": "宇宙云",
+   "perGb": 0.21,
+   "priceCny": 25,
+   "priceText": "月付¥14.9/月 100GB（天梯榜/家宽指南/月付榜多榜一致）；机场X记主推¥25/月 120GB，季付¥70、半年付¥130、年付¥230",
+   "pros": "VLESS + IEPL专线，全线不限速、不限设备，支持流量重置；套餐梯度完整：月付、季付、半年付、年付可选，年付小包折合¥8/月；自研客户端与第三方客户端双轨支持",
+   "rankReason": "在 4 个外部榜单上榜（最佳名次第 2）；运营约 3 年；主打档 ¥14.9/月 100GB；约 ¥0.15/GB；注意：风险等级低（机场X实测）；实测香港平均1880Mbps、晚高峰回落约8.5%",
+   "refund": "页面未写退款条款",
+   "regions": "香港、台湾、日本、新加坡、美国",
+   "residential": 0,
+   "riskNote": "风险等级低（机场X实测）；实测香港平均1880Mbps、晚高峰回落约8.5%",
+   "safetyScore": 14,
+   "sourceDate": "2026-10-02 更新",
+   "sourceName": "机场X榜单",
+   "sourceUrl": "https://jichangx.co/airport/",
+   "tags": [
+    "IEPL专线",
+    "月付14.9",
+    "不限设备"
+   ],
+   "trafficGb": 120,
+   "yearsActive": 3
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 3,
+     "score": 8.4,
+     "sourceName": "机场X榜单"
+    },
+    {
+     "rank": 4,
+     "score": 9.2,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 6,
+     "score": 9.4,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 7,
+     "score": 8.5,
+     "sourceName": "机场推荐 111 家"
+    },
+    {
+     "rank": 2,
+     "score": null,
+     "sourceName": "机场推荐·住宅/家宽指南"
+    },
+    {
+     "rank": 2,
+     "score": 8.6,
+     "sourceName": "月付机场推荐榜"
+    },
+    {
+     "rank": 7,
+     "score": 8.5,
+     "sourceName": "Clash机场排行榜"
+    },
+    {
+     "rank": 5,
+     "score": null,
+     "sourceName": "机长CN机场推荐清单"
+    }
+   ],
+   "bestFor": "港新美台日够用的日常用户、低预算长期年付用户、多设备共享",
+   "category": "general",
+   "compositeScore": 56,
+   "cons": "开业年份官方未公开，运营历史无法核对；暂无独立测速，IPLC与原生IP均为官方宣称；只覆盖五个地区，没有欧洲节点；不限时套餐约¥0.66/GB，只适合当备用",
+   "devices": "不限（官方宣称）",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": true,
+   "id": 4,
+   "ipIntro": "官方标注原生IP；60个节点均匀分布五地",
+   "lineType": "IPLC专线（官方宣称）/ 原生IP",
+   "listAppearances": [
+    {
+     "rank": 3,
+     "score": 8.4,
+     "sourceName": "机场X榜单"
+    },
+    {
+     "rank": 4,
+     "score": 9.2,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 6,
+     "score": 9.4,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 7,
+     "score": 8.5,
+     "sourceName": "机场推荐 111 家"
+    }
+   ],
+   "name": "光速云",
+   "perGb": 0.16,
+   "priceCny": 23,
+   "priceText": "月付¥23/月 148GB；轻量版年付¥99折合¥8.25/月 59GB；月付榜另记真实月付¥17/月 110GB，档位口径不一、以官网为准",
+   "pros": "节点分布均匀：香港20个，新加坡、美国、台湾、日本各10个；轻量版年付¥99折合¥8.25/月59GB；VLESS协议，官方标注IPLC专线与原生IP；官方宣称不限设备，四端都有官方客户端",
+   "rankReason": "在 4 个外部榜单上榜（最佳名次第 3）；运营年限未公开；主打档 ¥23/月 148GB；约 ¥0.16/GB；注意：风险等级中；线路与解锁均为官方宣称、未实测",
+   "refund": "页面未写退款条款",
+   "regions": "香港、新加坡、美国、台湾、日本",
+   "residential": 1,
+   "riskNote": "风险等级中；线路与解锁均为官方宣称、未实测",
+   "safetyScore": 10,
+   "sourceDate": "2026-10-02 更新",
+   "sourceName": "机场X榜单",
+   "sourceUrl": "https://jichangx.co/airport/",
+   "tags": [
+    "原生IP",
+    "节点均匀"
+   ],
+   "trafficGb": 148,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 4,
+     "score": 8.7,
+     "sourceName": "机场X榜单"
+    },
+    {
+     "rank": 3,
+     "score": 8.8,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 3,
+     "score": 9.7,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 8,
+     "score": 8.4,
+     "sourceName": "机场推荐 111 家"
+    },
+    {
+     "rank": 3,
+     "score": 8.8,
+     "sourceName": "Clash机场排行榜"
+    }
+   ],
+   "bestFor": "要专线规格的日常用户、多客户端与自定义配置用户",
+   "category": "general",
+   "compositeScore": 62,
+   "cons": "节点总数与协议类型官方未公开，暂无独立测速；只覆盖港、日、新、美西四地，没有欧洲与台湾节点；基础版限制设备数；没有一次性买断档",
+   "devices": "基础版有限制，进阶版及以上不限",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": true,
+   "id": 5,
+   "ipIntro": "官方标注ChatGPT、Claude、Cursor、Netflix等；节点总数与协议未公开",
+   "lineType": "IEPL专线 / IPLC内网 / 三网BGP入口",
+   "listAppearances": [
+    {
+     "rank": 4,
+     "score": 8.7,
+     "sourceName": "机场X榜单"
+    },
+    {
+     "rank": 3,
+     "score": 8.8,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 3,
+     "score": 9.7,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 8,
+     "score": 8.4,
+     "sourceName": "机场推荐 111 家"
+    }
+   ],
+   "name": "暮光网络",
+   "perGb": 0.17,
+   "priceCny": 20,
+   "priceText": "月付¥20/月 120GB；进阶版¥38/月 260GB；旗舰版¥68/月 600GB；年付轻量版¥109/年折合¥9.08/月 70GB",
+   "pros": "线路规格写得最具体：IEPL物理专线 + IPLC内网 + 三网BGP入口；2023年底开业，在新收录几家中运营时间最长；第三方客户端支持最广（Clash Verge Rev、Shadowrocket、Surge、Quantumult X、sing-box等）",
+   "rankReason": "在 3 个外部榜单上榜（最佳名次第 3）；运营约 3 年；主打档 ¥20/月 120GB；约 ¥0.17/GB；注意：风险等级中；线路为官方宣称、未实测",
+   "refund": "页面未写退款条款",
+   "regions": "香港、日本、新加坡、美国（西海岸）",
+   "residential": 0,
+   "riskNote": "风险等级中；线路为官方宣称、未实测",
+   "safetyScore": 14,
+   "sourceDate": "2026-10-02 更新",
+   "sourceName": "机场X榜单",
+   "sourceUrl": "https://jichangx.co/airport/",
+   "tags": [
+    "三网BGP",
+    "客户端最广"
+   ],
+   "trafficGb": 120,
+   "yearsActive": 3
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 6,
+     "score": 8.6,
+     "sourceName": "机场X榜单"
+    },
+    {
+     "rank": 10,
+     "score": 9.2,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 4,
+     "score": 9.6,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 4,
+     "score": 8.7,
+     "sourceName": "机场推荐 111 家"
+    },
+    {
+     "rank": 4,
+     "score": 8.8,
+     "sourceName": "Clash机场排行榜"
+    }
+   ],
+   "bestFor": "按月订阅的中量用户、多设备家庭共享、需要英国节点的人",
+   "category": "general",
+   "compositeScore": 45.5,
+   "cons": "协议类型与支持的客户端官方均未公开；2025年开业，运营时间短，暂无独立测速；最低月付¥27，没有¥10以内的小包；买断档单价明显更贵（约¥0.65-0.74/GB），只适合当备用",
+   "devices": "不限（官方宣称）",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": true,
+   "id": 6,
+   "ipIntro": "官方宣称全IPLC线路；含英国节点",
+   "lineType": "IPLC专线（官方宣称）",
+   "listAppearances": [
+    {
+     "rank": 6,
+     "score": 8.6,
+     "sourceName": "机场X榜单"
+    },
+    {
+     "rank": 10,
+     "score": 9.2,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 4,
+     "score": 9.6,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 4,
+     "score": 8.7,
+     "sourceName": "机场推荐 111 家"
+    }
+   ],
+   "name": "微风网络",
+   "perGb": 0.14,
+   "priceCny": 27,
+   "priceText": "月付¥27/月 200GB；清风年付¥137/年折合¥11.42/月 100GB；破风¥57/月 500GB；御风¥127/月 1200GB",
+   "pros": "乘风版¥27/月200GB，每GB约¥0.14，是收录专线档里单价较低的一档；官方宣称全IPLC线路，不限同时在线设备数；有两档永久不限时套餐；60+节点覆盖六个地区，含英国节点",
+   "rankReason": "在 4 个外部榜单上榜（最佳名次第 4）；运营约 1 年；主打档 ¥27/月 200GB；约 ¥0.14/GB；注意：风险等级中；线路为官方宣称、未实测",
+   "refund": "页面未写退款条款",
+   "regions": "香港、台湾、日本、新加坡、美国、英国",
+   "residential": 0,
+   "riskNote": "风险等级中；线路为官方宣称、未实测",
+   "safetyScore": 7,
+   "sourceDate": "2026-10-02 更新",
+   "sourceName": "机场X榜单",
+   "sourceUrl": "https://jichangx.co/airport/",
+   "tags": [
+    "全IPLC宣称",
+    "英国节点"
+   ],
+   "trafficGb": 200,
+   "yearsActive": 1
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 7,
+     "score": 8.5,
+     "sourceName": "机场X榜单"
+    },
+    {
+     "rank": 2,
+     "score": 9.3,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 2,
+     "score": 9.8,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 9,
+     "score": 8.4,
+     "sourceName": "机场推荐 111 家"
+    },
+    {
+     "rank": 7,
+     "score": null,
+     "sourceName": "机场推荐·住宅/家宽指南"
+    },
+    {
+     "rank": 2,
+     "score": 9.1,
+     "sourceName": "Clash机场排行榜"
+    },
+    {
+     "rank": 14,
+     "score": null,
+     "sourceName": "机长CN机场推荐清单"
+    }
+   ],
+   "bestFor": "需要小众地区节点的人、预算紧的学生党、多设备共享",
+   "category": "general",
+   "compositeScore": 51.3,
+   "cons": "开业年份官方未公开，跑路风险不好评估；暂无独立测速；土耳其、越南、菲律宾等小众地区节点通常最弱，买前需要确认；不限时套餐约¥0.66/GB，比月付档贵近四倍",
+   "devices": "不限（官方宣称）",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": true,
+   "id": 7,
+   "ipIntro": "官方标注IPLC、BGP、原生IP三类线路；57+节点",
+   "lineType": "IPLC专线 / BGP中转 / 原生IP",
+   "listAppearances": [
+    {
+     "rank": 7,
+     "score": 8.5,
+     "sourceName": "机场X榜单"
+    },
+    {
+     "rank": 2,
+     "score": 9.3,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 2,
+     "score": 9.8,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 9,
+     "score": 8.4,
+     "sourceName": "机场推荐 111 家"
+    }
+   ],
+   "name": "飞猫云",
+   "perGb": 0.17,
+   "priceCny": 25,
+   "priceText": "月付¥25/月 150GB；学生版年付¥84折合¥7/月 50GB；星环版¥45/月 300GB；银河版¥85/月 600GB",
+   "pros": "地区覆盖最广：9个地区，除港台日新美外还有德国、土耳其、菲律宾、越南；学生版年付¥84折合¥7/月50GB，是门槛最低的长期档之一；VLESS协议；官方宣称不限设备，四端都有官方客户端",
+   "rankReason": "在 4 个外部榜单上榜（最佳名次第 2）；运营年限未公开；主打档 ¥25/月 150GB；约 ¥0.17/GB；注意：风险等级中；线路与解锁均为官方宣称、未实测",
+   "refund": "页面未写退款条款",
+   "regions": "香港、台湾、日本、新加坡、美国、德国、土耳其、菲律宾、越南（9个地区）",
+   "residential": 0,
+   "riskNote": "风险等级中；线路与解锁均为官方宣称、未实测",
+   "safetyScore": 10,
+   "sourceDate": "2026-10-02 更新",
+   "sourceName": "机场X榜单",
+   "sourceUrl": "https://jichangx.co/airport/",
+   "tags": [
+    "9地区",
+    "学生版"
+   ],
+   "trafficGb": 150,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 8,
+     "score": 8.3,
+     "sourceName": "机场X榜单"
+    },
+    {
+     "rank": 6,
+     "score": 7.7,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 8,
+     "score": 9.2,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 12,
+     "score": 8,
+     "sourceName": "Clash机场排行榜"
+    }
+   ],
+   "bestFor": "低预算长期年付用户、港日台节点够用的日常用户、想囤备用流量包的人",
+   "category": "general",
+   "compositeScore": 35.6,
+   "cons": "单次测速中美国节点仅约14MB/s，新加坡SIN-02节点近乎不可用，买前务必实测常用节点；设备数限制与开业年份官方均未公开；暂无独立复测数据；永久流量包约¥1/GB，只适合当备用",
+   "devices": "未公开",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": true,
+   "id": 8,
+   "ipIntro": "官方标注ChatGPT、Claude、Gemini、Netflix等；50+节点",
+   "lineType": "IPLC专线（官方宣称）",
+   "listAppearances": [
+    {
+     "rank": 8,
+     "score": 8.3,
+     "sourceName": "机场X榜单"
+    },
+    {
+     "rank": 6,
+     "score": 7.7,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 8,
+     "score": 9.2,
+     "sourceName": "机场推荐 76 家"
+    }
+   ],
+   "name": "无忧链接",
+   "perGb": 0.19,
+   "priceCny": 19,
+   "priceText": "月付¥19/月 100GB；MINI年付¥79折合¥6.58/月 40GB；省心¥33/月 200GB；随心¥77/月 500GB",
+   "pros": "MINI链接年付¥79折合¥6.58/月40GB，是收录品牌中门槛最低的长期档；舒心链接¥19/月100GB，在标注专线的机场里入门价偏低；VLESS协议，官方宣称全IPLC，四端都有官方客户端；有100GB/300GB两档永久流量包",
+   "rankReason": "在 3 个外部榜单上榜（最佳名次第 6）；运营年限未公开；主打档 ¥19/月 100GB；约 ¥0.19/GB；注意：风险等级中；线路为官方宣称；美国节点单次测速偏弱",
+   "refund": "页面未写退款条款",
+   "regions": "香港、新加坡、日本、台湾、美国",
+   "residential": 0,
+   "riskNote": "风险等级中；线路为官方宣称；美国节点单次测速偏弱",
+   "safetyScore": 10,
+   "sourceDate": "2026-10-02 更新",
+   "sourceName": "机场X榜单",
+   "sourceUrl": "https://jichangx.co/airport/",
+   "tags": [
+    "年付小包",
+    "入门低价"
+   ],
+   "trafficGb": 100,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 1,
+     "score": null,
+     "sourceName": "机场推荐·住宅/家宽指南"
+    },
+    {
+     "rank": 13,
+     "score": 7.9,
+     "sourceName": "Clash机场排行榜"
+    }
+   ],
+   "bestFor": "跨国AI深度交互、外贸电商与高风控出海业务首选",
+   "category": "general",
+   "compositeScore": 27,
+   "cons": "全IPLC专线节点单节点标称最高2.5Gbps，全节点1x倍率；公开资料较少",
+   "devices": "未公开",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": false,
+   "id": 9,
+   "ipIntro": "标配原生住宅宽带池；专属AI分流；晚高峰丢包率实测0.0%",
+   "lineType": "纯IEPL物理专线",
+   "listAppearances": [],
+   "name": "速界",
+   "perGb": 0.17,
+   "priceCny": 25,
+   "priceText": "月付¥25/月 150GB；另有15元50GB单月试用档（Clash榜）",
+   "pros": "纯IEPL物理专线，晚高峰丢包率实测0.0%恒定极稳；标配原生住宅宽带池，AI与金融账号免封号风控；单G成本约0.16元",
+   "rankReason": "未进入四个计分榜单的前列名单；运营约 2 年；主打档 ¥25/月 150GB；约 ¥0.17/GB；注意：家宽指南将其列为AI场景首选；天梯榜综合8.3分",
+   "refund": "页面未写退款条款",
+   "regions": "未公开具体地区",
+   "residential": 1,
+   "riskNote": "家宽指南将其列为AI场景首选；天梯榜综合8.3分",
+   "safetyScore": 10,
+   "sourceDate": "2026-09-29 数据（家宽指南结合2026年9月最新数据）",
+   "sourceName": "机场推荐·住宅/家宽指南",
+   "sourceUrl": "https://www.airporttuijian.com/wiki/residential-airport-guide/",
+   "tags": [
+    "原生住宅IP",
+    "AI首选",
+    "IEPL专线"
+   ],
+   "trafficGb": 150,
+   "yearsActive": 2
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 5,
+     "score": null,
+     "sourceName": "机场推荐·住宅/家宽指南"
+    },
+    {
+     "rank": 10,
+     "score": 8.2,
+     "sourceName": "Clash机场排行榜"
+    },
+    {
+     "rank": 6,
+     "score": null,
+     "sourceName": "机长CN机场推荐清单"
+    }
+   ],
+   "bestFor": "4K极清流媒体、海量数据备份与大文件吞吐场景；20元档大流量高吞吐",
+   "category": "general",
+   "compositeScore": 29,
+   "cons": "公开资料较少",
+   "devices": "未公开",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": true,
+   "id": 10,
+   "ipIntro": "高清流媒体原生解锁；晚高峰丢包率实测0.0%",
+   "lineType": "纯IEPL高速专线",
+   "listAppearances": [],
+   "name": "一翻云",
+   "perGb": 0.13,
+   "priceCny": 20,
+   "priceText": "月付¥20/月 150GB；年付小包¥98/年折合¥8.2/月 60GB",
+   "pros": "20元月付档直接提供150GB纯专线流量，多线程测速能稳稳吃满400M本地宽带；单G成本仅0.13元；晚高峰吞吐强劲",
+   "rankReason": "未进入四个计分榜单的前列名单；运营年限未公开；主打档 ¥20/月 150GB；约 ¥0.13/GB",
+   "refund": "页面未写退款条款",
+   "regions": "未公开具体地区",
+   "residential": 0,
+   "riskNote": "",
+   "safetyScore": 10,
+   "sourceDate": "2026-09-29 数据（家宽指南结合2026年9月最新数据）",
+   "sourceName": "机场推荐·住宅/家宽指南",
+   "sourceUrl": "https://www.airporttuijian.com/wiki/residential-airport-guide/",
+   "tags": [
+    "大流量",
+    "单价低"
+   ],
+   "trafficGb": 150,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 6,
+     "score": null,
+     "sourceName": "机场推荐·住宅/家宽指南"
+    },
+    {
+     "rank": 24,
+     "score": 7.2,
+     "sourceName": "Clash机场排行榜"
+    }
+   ],
+   "bestFor": "19-20元给足150GB专线配额、大流量下载追剧",
+   "category": "general",
+   "compositeScore": 29,
+   "cons": "公开资料较少",
+   "devices": "未公开",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": false,
+   "id": 11,
+   "ipIntro": "支持流媒体原生解锁；晚高峰丢包率实测0.2%",
+   "lineType": "纯IEPL专线中转",
+   "listAppearances": [],
+   "name": "灵猫网络",
+   "perGb": 0.13,
+   "priceCny": 19,
+   "priceText": "月付¥19/月 150GB",
+   "pros": "19元月付提供150GB充足配额，多机并发下载毫不卡顿；兼顾大带宽吞吐与不限时按量组合",
+   "rankReason": "未进入四个计分榜单的前列名单；运营年限未公开；主打档 ¥19/月 150GB；约 ¥0.13/GB",
+   "refund": "页面未写退款条款",
+   "regions": "未公开具体地区",
+   "residential": 0,
+   "riskNote": "",
+   "safetyScore": 10,
+   "sourceDate": "2026-09-29 数据（家宽指南结合2026年9月最新数据）",
+   "sourceName": "机场推荐·住宅/家宽指南",
+   "sourceUrl": "https://www.airporttuijian.com/wiki/residential-airport-guide/",
+   "tags": [
+    "大流量",
+    "月付19"
+   ],
+   "trafficGb": 150,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 8,
+     "score": 7.6,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 4,
+     "score": null,
+     "sourceName": "机场推荐·住宅/家宽指南"
+    },
+    {
+     "rank": 6,
+     "score": 7.4,
+     "sourceName": "月付机场推荐榜"
+    },
+    {
+     "rank": 22,
+     "score": 7.3,
+     "sourceName": "Clash机场排行榜"
+    },
+    {
+     "rank": 7,
+     "score": null,
+     "sourceName": "机长CN机场推荐清单"
+    }
+   ],
+   "bestFor": "注重节点数量、多地区覆盖、三网适配和线路调度能力的用户",
+   "category": "general",
+   "compositeScore": 31.2,
+   "cons": "资料未写明IEPL专线；AI与流媒体资料未提供",
+   "devices": "未公开",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": true,
+   "id": 12,
+   "ipIntro": "60+节点、三网优化、智能负载均衡；AI与流媒体资料未提供",
+   "lineType": "三网优化 / 智能负载均衡（未标注专线）",
+   "listAppearances": [
+    {
+     "rank": 8,
+     "score": 7.6,
+     "sourceName": "机场通天梯榜"
+    }
+   ],
+   "name": "唯兔云",
+   "perGb": 0.15,
+   "priceCny": 14.9,
+   "priceText": "月付¥14.9/月 100GB；年付¥149/年折合¥12.4/月 120GB；进阶月付¥25/月 200GB",
+   "pros": "真实月付14.9元，不用一次付全年；100GB流量够中度使用；资料写明60+节点和三网优化",
+   "rankReason": "在 1 个外部榜单上榜（最佳名次第 8）；运营年限未公开；主打档 ¥14.9/月 100GB；约 ¥0.15/GB；注意：风险等级低（天梯榜）；月付榜记2020年运营、天梯榜记2023年起，口径不一",
+   "refund": "页面未写退款条款",
+   "regions": "60+节点，全球多地",
+   "residential": 0,
+   "riskNote": "风险等级低（天梯榜）；月付榜记2020年运营、天梯榜记2023年起，口径不一",
+   "safetyScore": 10,
+   "sourceDate": "2026-11-07 最近更新",
+   "sourceName": "月付机场推荐榜",
+   "sourceUrl": "https://jichangz.world/recommend/monthly/",
+   "tags": [
+    "月付14.9",
+    "60+节点"
+   ],
+   "trafficGb": 100,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 1,
+     "score": null,
+     "sourceName": "翻墙岛产品线横评"
+    }
+   ],
+   "bestFor": "轻度、多设备用户选¥19.9档；备用不限时包",
+   "category": "general",
+   "compositeScore": 20,
+   "cons": "¥8档只给1台设备，手机连上电脑就掉线，对绝大多数人不可用；低价档流量仅30GB/月",
+   "devices": "¥8档仅1台设备；¥19.9档10台",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": false,
+   "id": 13,
+   "ipIntro": "低价入门档；有不限时流量包",
+   "lineType": "SS-Obfs / Trojan Plus",
+   "listAppearances": [],
+   "name": "自由猫",
+   "perGb": 0.27,
+   "priceCny": 8,
+   "priceText": "月付¥8/月 30GB（小仓鼠档，1台设备）；¥19.9档10台、200GB；不限时5TB ¥439",
+   "pros": "¥8起步门槛低；从¥8到¥19.9设备数从1台跳到10台；有不限时5TB包¥439（0.0878元/GB）",
+   "rankReason": "未进入四个计分榜单的前列名单；运营年限未公开；主打档 ¥8/月 30GB；约 ¥0.27/GB；注意：翻墙岛横评在售19家之一；低价档设备数是首要判据",
+   "refund": "页面未写退款条款",
+   "regions": "未公开",
+   "residential": 0,
+   "riskNote": "翻墙岛横评在售19家之一；低价档设备数是首要判据",
+   "safetyScore": 10,
+   "sourceDate": "2026-11-09 快照",
+   "sourceName": "翻墙岛产品线横评",
+   "sourceUrl": "https://fanqiangdao.com/post/airport-product-line-substitution-review-2026/",
+   "tags": [
+    "低价入门",
+    "不限时包"
+   ],
+   "trafficGb": 30,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 4,
+     "score": null,
+     "sourceName": "翻墙岛产品线横评"
+    }
+   ],
+   "bestFor": "认准全线专线、不想低档被降级的用户",
+   "category": "general",
+   "compositeScore": 23,
+   "cons": "新疆档贵60%（100GB ¥32对常规¥20），为特殊线路落地成本",
+   "devices": "全部5台设备",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": false,
+   "id": 14,
+   "ipIntro": "全线专线结构，7档全部标IEPL专线",
+   "lineType": "全线IEPL专线",
+   "listAppearances": [],
+   "name": "SS-ID",
+   "perGb": 0.2,
+   "priceCny": 20,
+   "priceText": "月付¥20/月 100GB起，7档100GB ¥20至600GB ¥85；新疆100GB ¥32",
+   "pros": "7档全部标IEPL专线、全部5台设备，档位只按流量递增，买小档不会被降级；结构最干净的全线专线之一",
+   "rankReason": "未进入四个计分榜单的前列名单；运营年限未公开；主打档 ¥20/月 100GB；约 ¥0.2/GB；注意：翻墙岛横评列为7家全线专线结构之一",
+   "refund": "页面未写退款条款",
+   "regions": "未公开具体地区",
+   "residential": 0,
+   "riskNote": "翻墙岛横评列为7家全线专线结构之一",
+   "safetyScore": 10,
+   "sourceDate": "2026-11-09 快照",
+   "sourceName": "翻墙岛产品线横评",
+   "sourceUrl": "https://fanqiangdao.com/post/airport-product-line-substitution-review-2026/",
+   "tags": [
+    "全线专线",
+    "IEPL"
+   ],
+   "trafficGb": 100,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 3,
+     "score": null,
+     "sourceName": "翻墙岛产品线横评"
+    },
+    {
+     "rank": 1,
+     "score": null,
+     "sourceName": "跨进通场景速查"
+    }
+   ],
+   "bestFor": "预算紧的个人卖家、想小额试水住宅属性入口的人、备线",
+   "category": "residential",
+   "compositeScore": null,
+   "cons": "测评站2025年12月打一星、点评“质量极差，联通+移动入口”；监测站中位延迟1974ms vs 6月月报3.59ms，线路表现波动大；公开渠道价格对不上账，套餐体系正在改版；官网公开页面未注明退款条款；计费倍率官网未注明",
+   "devices": "50G档2台，100G往上4台",
+   "hasMonthly": true,
+   "hasQuarterly": true,
+   "hasYearly": true,
+   "id": 15,
+   "ipIntro": "套餐明标ISP住宅IP、原生IP；住宅IP档¥30/100GB、原生IP档¥19.9/100GB；不限时包为原生住宅IP",
+   "lineType": "中转隧道（天梯榜）；套餐明标ISP住宅IP、原生IP",
+   "listAppearances": [],
+   "name": "仙路湾",
+   "perGb": 0.2,
+   "priceCny": 10,
+   "priceText": "月付¥10/月 50GB（2台）；100GB ¥20/月、150GB ¥30/月、200GB ¥40/月（4台）；季付28.5、半年54、年付102（50G档）；不限时包¥50/100G起",
+   "pros": "便宜、流量给得大方、套餐明标住宅属性；监测站给90分上下、可用率拉满、起步价低；19家在售机场里唯一还在卖住宅/原生IP的",
+   "rankReason": "",
+   "refund": "官网公开页面未注明退款条款，下单前需直接问客服",
+   "regions": "港台日新等20个地区有家宽标注（监测站记录）",
+   "residential": 1,
+   "riskNote": "口碑两极：监测站90+分、可用率满；测评站一星差评；监测数据最近一个月也有波动，尚未进入“稳了”的状态；只建议月付、小额、留后路；套餐半年内改了一轮，年付等于赌体系不变",
+   "safetyScore": 5,
+   "sourceDate": "截至2026-09官网公开价格（评测更新2026-12-03）",
+   "sourceName": "跨进通仙路湾评测",
+   "sourceUrl": "https://tools.kuajintong.com/airports/reviews/xianluwan/",
+   "tags": [
+    "住宅IP",
+    "原生IP",
+    "口碑两极",
+    "月付试水"
+   ],
+   "trafficGb": 50,
+   "yearsActive": 1
+  },
+  {
+   "allAppearances": [],
+   "bestFor": "需要原生IP、注重隐私与低调运营、AI工具重度用户、冷门原生节点需求",
+   "category": "residential",
+   "compositeScore": null,
+   "cons": "按美元或等值定价，汇率波动影响实际价格；新用户注册时常需要邀请或排队；至多2个在线IP，全家共用不够",
+   "devices": "至多2个在线IP",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": false,
+   "id": 16,
+   "ipIntro": "原生IP多，AI和流媒体风控概率低；老牌运营",
+   "lineType": "全专线（IPLC专线 + 原生IP）",
+   "listAppearances": [],
+   "name": "Nexitally（奶昔）",
+   "perGb": 0.22,
+   "priceCny": 111.87,
+   "priceText": "月付¥111.87/月 500GB（高端榜Smart Access主力档）；月付榜另记¥74.55/月 100GB，档位口径不一、以官网为准",
+   "pros": "运营时间长（2018年起），口碑在老用户中很稳；原生IP多，AI和流媒体风控概率低；节点覆盖广，含冷门原生节点",
+   "rankReason": "",
+   "refund": "页面未写退款条款",
+   "regions": "菲律宾、韩国、台湾、香港、日本、美国等",
+   "residential": 1,
+   "riskNote": "高端榜综合评分8.6；入门的Smart Air档实测显示已售罄",
+   "safetyScore": 17,
+   "sourceDate": "实测校验 2026-11-28",
+   "sourceName": "高端机场榜",
+   "sourceUrl": "https://www.haojichang.top/tuijian/gaoduan/",
+   "tags": [
+    "原生IP",
+    "老牌",
+    "高端"
+   ],
+   "trafficGb": 500,
+   "yearsActive": 8
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 11,
+     "score": 9.1,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 7,
+     "score": 8.8,
+     "sourceName": "高端机场榜"
+    },
+    {
+     "rank": 10,
+     "score": 9.1,
+     "sourceName": "月付机场推荐榜"
+    },
+    {
+     "rank": 3,
+     "score": null,
+     "sourceName": "魔法上网指南榜单中心"
+    }
+   ],
+   "bestFor": "大流量 + 专线、多设备家庭、流媒体4K、冷门地区出口",
+   "category": "residential",
+   "compositeScore": 34,
+   "cons": "最低档价格门槛高，不太适合轻度用户；只用港日美三地时价格和门槛都不划算；屏蔽22端口和高位端口、禁用邮件协议，仅限中国大陆使用",
+   "devices": "Special档5台；常规套餐10台",
+   "hasMonthly": true,
+   "hasQuarterly": true,
+   "hasYearly": true,
+   "id": 17,
+   "ipIntro": "涵盖100+国家和地区，原生住宅IP落地；需要冷门国家出口、家宽或原生IP落地时唯一真正合适",
+   "lineType": "全专线 IEPL专线",
+   "listAppearances": [
+    {
+     "rank": 11,
+     "score": 9.1,
+     "sourceName": "机场通天梯榜"
+    }
+   ],
+   "name": "TAG",
+   "perGb": 0.23,
+   "priceCny": 114,
+   "priceText": "月付¥114/月 500GB；季付Bronze折合约¥62/月；全球原生年付¥1280/年 600GB/月",
+   "pros": "500GB起步的专线套餐，每GB单价在专线里反而不高；节点与地区覆盖广，流媒体解锁标注清楚；老牌，社群口碑稳定",
+   "rankReason": "",
+   "refund": "页面未写退款条款",
+   "regions": "全球80+国家、100+国家和地区，冷门国家与原生住宅落地",
+   "residential": 1,
+   "riskNote": "高端榜综合评分8.8；月付榜综合9.1",
+   "safetyScore": 17,
+   "sourceDate": "实测校验 2026-11-28",
+   "sourceName": "高端机场榜",
+   "sourceUrl": "https://www.haojichang.top/tuijian/gaoduan/",
+   "tags": [
+    "全球80+国家",
+    "大流量",
+    "原生IP"
+   ],
+   "trafficGb": 500,
+   "yearsActive": 8
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 8,
+     "score": 8.9,
+     "sourceName": "高端机场榜"
+    },
+    {
+     "rank": 6,
+     "score": null,
+     "sourceName": "魔法上网指南榜单中心"
+    }
+   ],
+   "bestFor": "高端线路与主流地区、目标明确的用户",
+   "category": "residential",
+   "compositeScore": null,
+   "cons": "只有Gold能月付且没有冷门地区，适合目标明确的用户；开业2021年为单一来源说法",
+   "devices": "未写明具体台数",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": true,
+   "id": 18,
+   "ipIntro": "奶昔同源的专线分站；常用地区质量口碑好",
+   "lineType": "全专线（IPLC专线，第三方说法）",
+   "listAppearances": [],
+   "name": "AmyTelecom",
+   "perGb": 0.19,
+   "priceCny": 57.75,
+   "priceText": "月付¥57.75/月 300GB（Gold档，唯一可月付档）；天梯榜另记年付折算约¥22.75/月起 80GB，口径不一、以官网为准",
+   "pros": "全专线里综合评分最高（高端榜8.9）；常用地区质量口碑好",
+   "rankReason": "",
+   "refund": "页面未写退款条款",
+   "regions": "主流地区；没有冷门地区",
+   "residential": 1,
+   "riskNote": "高端榜综合评分8.9；天梯榜综合8.5",
+   "safetyScore": 17,
+   "sourceDate": "实测校验 2026-11-28",
+   "sourceName": "高端机场榜",
+   "sourceUrl": "https://www.haojichang.top/tuijian/gaoduan/",
+   "tags": [
+    "高端",
+    "全专线"
+   ],
+   "trafficGb": 300,
+   "yearsActive": 5
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 2,
+     "score": null,
+     "sourceName": "跨进通场景速查"
+    }
+   ],
+   "bestFor": "ChatGPT/Claude深度使用、海外流媒体风控严苛场景",
+   "category": "residential",
+   "compositeScore": null,
+   "cons": "价格需登录查看（天梯榜）；流量规格未在榜单页写明",
+   "devices": "页面未写设备数",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": false,
+   "id": 19,
+   "ipIntro": "家宽机场，特色家宽住宅IP，专为ChatGPT、Claude深度使用者及海外流媒体风控严苛场景设计",
+   "lineType": "家宽专线（官网描述“最强纯净家宽专线”）",
+   "listAppearances": [],
+   "name": "Now 加速",
+   "perGb": null,
+   "priceCny": 15,
+   "priceText": "月付 ¥15起（GateRank月付栏；机场推荐76家亦标 ¥15/月起）；流量未在榜单页写明",
+   "pros": "家宽住宅IP，降低封号与限流风险；GateRank观察时长200天，评分88.61排第2",
+   "rankReason": "",
+   "refund": "页面未写退款条款",
+   "regions": "香港、台湾",
+   "residential": 1,
+   "riskNote": "GateRank评分88.61；天梯榜经济档评分7.1",
+   "safetyScore": 10,
+   "sourceDate": "2026-11-08 更新",
+   "sourceName": "GateRank全量榜",
+   "sourceUrl": "https://gate-rank.com/rankings/all",
+   "tags": [
+    "住宅IP",
+    "AI"
+   ],
+   "trafficGb": 30,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 18,
+     "score": null,
+     "sourceName": "翻墙岛产品线横评"
+    },
+    {
+     "rank": 10,
+     "score": 8.2,
+     "sourceName": "高端机场榜"
+    },
+    {
+     "rank": 3,
+     "score": null,
+     "sourceName": "跨进通场景速查"
+    }
+   ],
+   "bestFor": "晚高峰使用多的人",
+   "category": "residential",
+   "compositeScore": null,
+   "cons": "专线节点多为2.5倍率，按真实可用流量计算并不便宜；翻墙岛记其6档全部为季付/半年付/年付、没有月付档，与高端榜月付口径冲突，以官网为准",
+   "devices": "默认5台",
+   "hasMonthly": true,
+   "hasQuarterly": true,
+   "hasYearly": true,
+   "id": 20,
+   "ipIntro": "入口冗余和专线带宽；专线节点多为2.5倍率，按真实可用流量计算并不便宜",
+   "lineType": "专线+中转",
+   "listAppearances": [],
+   "name": "悠兔",
+   "perGb": 0.26,
+   "priceCny": 39,
+   "priceText": "月付¥39/月 150GB（高端榜入门首选档）；另有来源记¥119/月 1TB起步档、年付折算¥16.58/月，档位口径不一、以官网为准；翻墙岛记6档全部以季付/半年付/年付计价、没有月付档",
+   "pros": "本榜最便宜的月付（高端榜）；卖点是入口冗余和专线带宽，适合晚高峰使用多的人",
+   "rankReason": "",
+   "refund": "页面未写退款条款",
+   "regions": "未公开具体地区",
+   "residential": 1,
+   "riskNote": "高端榜综合评分8.2；周期口径各来源不一",
+   "safetyScore": 14,
+   "sourceDate": "实测校验 2026-11-28",
+   "sourceName": "高端机场榜",
+   "sourceUrl": "https://www.haojichang.top/tuijian/gaoduan/",
+   "tags": [
+    "季付",
+    "年付"
+   ],
+   "trafficGb": 150,
+   "yearsActive": 4
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 9,
+     "score": null,
+     "sourceName": "翻墙岛产品线横评"
+    },
+    {
+     "rank": 11,
+     "score": 8.8,
+     "sourceName": "月付机场推荐榜"
+    },
+    {
+     "rank": 4,
+     "score": null,
+     "sourceName": "魔法上网指南榜单中心"
+    }
+   ],
+   "bestFor": "专线主力、AI与YouTube 4K、多地区节点需求",
+   "category": "residential",
+   "compositeScore": null,
+   "cons": "经实测部分节点2-3倍率；公开资料和长期口碑较少",
+   "devices": "5台同时在线",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": false,
+   "id": 21,
+   "ipIntro": "节点多、冷门地区多；部分节点2-3倍率",
+   "lineType": "全专线（BGP入口 + IPLC/IEPL专线中转，另有家宽节点）",
+   "listAppearances": [],
+   "name": "MESL",
+   "perGb": 0.25,
+   "priceCny": 50,
+   "priceText": "月付¥50/月 200GB（高端榜Premium主力档）；月付榜另记¥50/月 100GB；翻墙岛记起步¥35、顶档3072GB ¥599，档位口径不一、以官网为准",
+   "pros": "节点多、冷门地区多的全专线机场；月付¥50起不算便宜，适合需要多地区节点的用户先月付试用；大流量月付顶档3072GB",
+   "rankReason": "",
+   "refund": "页面未写退款条款",
+   "regions": "约170个节点，多地区、冷门地区多",
+   "residential": 1,
+   "riskNote": "高端榜综合评分8.5；魔法指南证据等级：实测，风险中",
+   "safetyScore": 11,
+   "sourceDate": "实测校验 2026-11-28",
+   "sourceName": "高端机场榜",
+   "sourceUrl": "https://www.haojichang.top/tuijian/gaoduan/",
+   "tags": [
+    "全专线",
+    "多地区"
+   ],
+   "trafficGb": 200,
+   "yearsActive": 4
+  },
+  {
+   "allAppearances": [],
+   "bestFor": "Facebook / 跨境电商多账号矩阵、BM 管理",
+   "category": "static",
+   "compositeScore": null,
+   "cons": "不是机场：不适合当日常翻墙主力（流量、速度、客户端体验都不同）；来源页本身是厂商/评测性质内容",
+   "devices": "按 IP 个数计费，一号一 IP",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": false,
+   "id": 22,
+   "ipIntro": "原生独享静态住宅 IP，避免共享 IP 关联；支持指纹浏览器一键获取",
+   "lineType": "独享静态住宅 IP 代理",
+   "listAppearances": [],
+   "name": "IPDEEP",
+   "perGb": null,
+   "priceCny": null,
+   "priceText": "$2.4/月起 / IP（特价区），带宽 10M–50M 可选；价格以官网结算为准",
+   "pros": "严格一号一 IP；静态长期固定，适合社交账号养号",
+   "rankReason": "",
+   "refund": "",
+   "regions": "",
+   "residential": 1,
+   "riskNote": "实时价格与地区库存未核对官网结算页",
+   "safetyScore": 8,
+   "sourceDate": "2026-09-09",
+   "sourceName": "IPDEEP 静态住宅 IP 评测页",
+   "sourceUrl": "https://www.ipdeep.cn/static-residential/facebook-account-static-residential-proxy",
+   "tags": [
+    "独享IP",
+    "跨境电商"
+   ],
+   "trafficGb": null,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [],
+   "bestFor": "企业广告验证、大规模监测",
+   "category": "static",
+   "compositeScore": null,
+   "cons": "价格高；面向企业场景",
+   "devices": "按 IP 计费",
+   "hasMonthly": false,
+   "hasQuarterly": false,
+   "hasYearly": false,
+   "id": 23,
+   "ipIntro": "城市/ASN 级定位，企业 SLA",
+   "lineType": "静态 ISP 代理",
+   "listAppearances": [],
+   "name": "Bright Data",
+   "perGb": null,
+   "priceCny": null,
+   "priceText": "较高（来源未给具体价）",
+   "pros": "覆盖极广；企业级 SLA",
+   "rankReason": "",
+   "refund": "",
+   "regions": "覆盖极广",
+   "residential": 1,
+   "riskNote": "",
+   "safetyScore": 8,
+   "sourceDate": "2026-09-09",
+   "sourceName": "IPDEEP 静态住宅 IP 评测页（同业对照）",
+   "sourceUrl": "https://www.ipdeep.cn/static-residential/facebook-account-static-residential-proxy",
+   "tags": [
+    "独享IP",
+    "企业"
+   ],
+   "trafficGb": null,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [],
+   "bestFor": "大型团队高并发",
+   "category": "static",
+   "compositeScore": null,
+   "cons": "价格高",
+   "devices": "按 IP 计费",
+   "hasMonthly": false,
+   "hasQuarterly": false,
+   "hasYearly": false,
+   "id": 24,
+   "ipIntro": "静态 ISP，连通率高",
+   "lineType": "静态 ISP 代理",
+   "listAppearances": [],
+   "name": "Oxylabs",
+   "perGb": null,
+   "priceCny": null,
+   "priceText": "较高（来源未给具体价）",
+   "pros": "连通率高；适合高并发",
+   "rankReason": "",
+   "refund": "",
+   "regions": "",
+   "residential": 1,
+   "riskNote": "",
+   "safetyScore": 8,
+   "sourceDate": "2026-09-09",
+   "sourceName": "IPDEEP 静态住宅 IP 评测页（同业对照）",
+   "sourceUrl": "https://www.ipdeep.cn/static-residential/facebook-account-static-residential-proxy",
+   "tags": [
+    "独享IP",
+    "企业"
+   ],
+   "trafficGb": null,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [],
+   "bestFor": "中小团队灵活测试",
+   "category": "static",
+   "compositeScore": null,
+   "cons": "来源未给具体价，需官网核对",
+   "devices": "按 IP 购买、计费灵活",
+   "hasMonthly": false,
+   "hasQuarterly": false,
+   "hasYearly": false,
+   "id": 25,
+   "ipIntro": "按 IP 购买，适合灵活测试",
+   "lineType": "静态住宅 IP 代理",
+   "listAppearances": [],
+   "name": "Decodo",
+   "perGb": null,
+   "priceCny": null,
+   "priceText": "中等（来源未给具体价）",
+   "pros": "计费灵活",
+   "rankReason": "",
+   "refund": "",
+   "regions": "",
+   "residential": 1,
+   "riskNote": "",
+   "safetyScore": 8,
+   "sourceDate": "2026-09-09",
+   "sourceName": "IPDEEP 静态住宅 IP 评测页（同业对照）",
+   "sourceUrl": "https://www.ipdeep.cn/static-residential/facebook-account-static-residential-proxy",
+   "tags": [
+    "独享IP"
+   ],
+   "trafficGb": null,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [],
+   "bestFor": "本地化长期运营（FB/TikTok）",
+   "category": "static",
+   "compositeScore": null,
+   "cons": "来源未给具体价，需官网核对",
+   "devices": "按 IP 计费",
+   "hasMonthly": false,
+   "hasQuarterly": false,
+   "hasYearly": false,
+   "id": 26,
+   "ipIntro": "针对 FB/TikTok 定制，强调历史纯净度",
+   "lineType": "静态住宅 IP 代理",
+   "listAppearances": [],
+   "name": "IPFLY",
+   "perGb": null,
+   "priceCny": null,
+   "priceText": "中等（来源未给具体价）",
+   "pros": "针对社媒场景定制",
+   "rankReason": "",
+   "refund": "",
+   "regions": "",
+   "residential": 1,
+   "riskNote": "",
+   "safetyScore": 8,
+   "sourceDate": "2026-09-09",
+   "sourceName": "IPDEEP 静态住宅 IP 评测页（同业对照）",
+   "sourceUrl": "https://www.ipdeep.cn/static-residential/facebook-account-static-residential-proxy",
+   "tags": [
+    "独享IP",
+    "跨境电商"
+   ],
+   "trafficGb": null,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [],
+   "bestFor": "住宅家宽IP、ChatGPT/Claude重度使用、流媒体风控严苛场景",
+   "category": "residential",
+   "compositeScore": null,
+   "cons": "价格需登录查看；天梯榜综合仅7.1分",
+   "devices": "未公开",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": false,
+   "id": 87,
+   "ipIntro": "家宽住宅IP机场，专为ChatGPT、Claude深度使用者及海外流媒体风控严苛场景设计",
+   "lineType": "家宽专线（官网描述“最強純淨家寬專線”）",
+   "listAppearances": [],
+   "name": "Now加速",
+   "perGb": null,
+   "priceCny": 15,
+   "priceText": "GateRank记月付¥15；天梯榜记价格需登录查看，官网描述“最強純淨家寬專線”",
+   "pros": "GateRank全量榜第2名，分数89.10；特色家宽住宅IP，降低封号与限流风险",
+   "rankReason": "",
+   "refund": "",
+   "regions": "香港/台湾（GateRank记录）",
+   "residential": 1,
+   "riskNote": "GateRank第2名但该榜口碑存疑，仅作来源展示，不参与综合榜计分",
+   "safetyScore": 8,
+   "sourceDate": "",
+   "sourceName": "GateRank全量榜",
+   "sourceUrl": "https://gate-rank.com/rankings/all",
+   "tags": [
+    "家宽IP",
+    "住宅IP"
+   ],
+   "trafficGb": null,
+   "yearsActive": null
+  }
+ ],
+ "sourceRankings": [
+  {
+   "biasNote": "二猫云为本站长期合作的推广品牌，固定置顶；「官网」为推广链接，经跳转页进入，跳转页会显示官方域名供核对",
+   "entries": [
+    {
+     "name": "二猫云",
+     "rank": 1,
+     "score": 9.4,
+     "note": "三网优化 / IEPL 专线；¥20/月 130GB"
+    },
+    {
+     "name": "宇宙云",
+     "rank": 2,
+     "score": 9.2,
+     "note": "IEPL 专线；¥25/月 120GB"
+    },
+    {
+     "name": "光速云",
+     "rank": 3,
+     "score": 8.4,
+     "note": "IPLC 专线（官方宣称） / 原生 IP；¥23/月 148GB"
+    },
+    {
+     "name": "暮光网络",
+     "rank": 4,
+     "score": 8.7,
+     "note": "IEPL 专线 / IPLC 内网；¥20/月 120GB"
+    },
+    {
+     "name": "星岛梦",
+     "rank": 5,
+     "score": 8.6,
+     "note": "企业级内网专线；¥8/月起（年付小包）"
+    },
+    {
+     "name": "微风网络",
+     "rank": 6,
+     "score": 8.6,
+     "note": "IPLC 专线（官方宣称）；¥27/月 200GB"
+    },
+    {
+     "name": "飞猫云",
+     "rank": 7,
+     "score": 8.5,
+     "note": "IPLC 专线 / BGP 中转；¥25/月 150GB"
+    },
+    {
+     "name": "无忧链接",
+     "rank": 8,
+     "score": 8.3,
+     "note": "IPLC 专线（官方宣称）；¥19/月 100GB"
+    }
+   ],
+   "method": "收录需满足能拿到真实套餐与价格、能持续跟踪解锁状态、能接入每日自动监测；按五个维度打分：线路质量35%、稳定性与可靠性25%、AI服务解锁20%、性价比15%、客户端与体验5%；二猫云、宇宙云、星岛梦有多线程实测数据，其余5家线路规格与解锁为官方宣称，文中明确标注；价格每月复核一次，以官网结算页为准",
+   "sourceDate": "2026-10-02 更新",
+   "sourceKey": "jichangx",
+   "sourceName": "机场X榜单",
+   "sourceUrl": "https://jichangx.co/airport/",
+   "group": "main",
+   "status": {
+    "ok": true,
+    "lastChecked": "2026-12-05T03:00:46.489Z",
+    "note": "本次刷新读到 8 条"
+   }
+  },
+  {
+   "biasNote": "星岛梦、飞猫云、暮光加速、光速云、二猫云、无忧链接、宇宙云、唯兔云为本站置顶推荐品牌，按固定顺序排在最前",
+   "entries": [
+    {
+     "name": "星岛梦",
+     "rank": 1,
+     "score": 9.3,
+     "note": "均衡档；年付折算 ¥8/月 60GB"
+    },
+    {
+     "name": "飞猫云",
+     "rank": 2,
+     "score": 9.3,
+     "note": "经济档；年付折算 ¥7/月 50GB"
+    },
+    {
+     "name": "暮光加速",
+     "rank": 3,
+     "score": 8.8,
+     "note": "均衡档；¥20/月 月付 120GB"
+    },
+    {
+     "name": "光速云",
+     "rank": 4,
+     "score": 9.2,
+     "note": "均衡档；年付折算 ¥7.5/月 59GB"
+    },
+    {
+     "name": "二猫云",
+     "rank": 5,
+     "score": 8.4,
+     "note": "均衡档；¥20/月 月付 130GB"
+    },
+    {
+     "name": "无忧链接",
+     "rank": 6,
+     "score": 7.7,
+     "note": "均衡档；¥19/月 月付 100GB"
+    },
+    {
+     "name": "宇宙云",
+     "rank": 7,
+     "score": 8,
+     "note": "均衡档；¥14.9/月 月付 100GB"
+    },
+    {
+     "name": "唯兔云",
+     "rank": 8,
+     "score": 7.6,
+     "note": "经济档；¥14.9/月 月付 100GB"
+    },
+    {
+     "name": "WgetCloud",
+     "rank": 9,
+     "score": 9.3,
+     "note": "专线档；¥79/月起 100GB"
+    },
+    {
+     "name": "微风网络",
+     "rank": 10,
+     "score": 9.2,
+     "note": "均衡档；年付折算 ¥7/月 50GB"
+    },
+    {
+     "name": "TAG",
+     "rank": 11,
+     "score": 9.1,
+     "note": "专线档；¥114/月起 500GB"
+    },
+    {
+     "name": "Nexitally",
+     "rank": 12,
+     "score": 9,
+     "note": "专线档；¥74.55/月起 200GB"
+    }
+   ],
+   "method": "75家主流机场综合天梯榜，按五个评分维度打分，分T0/T1等五个梯队；星岛梦、飞猫云、暮光加速、光速云、二猫云、无忧链接、宇宙云、唯兔云为本站置顶推荐品牌，按固定顺序排在最前，其余品牌按综合评分排序",
+   "sourceDate": "发布2026-11-07，更新2026-11-08",
+   "sourceKey": "jichangt",
+   "sourceName": "机场通天梯榜",
+   "sourceUrl": "https://jichangt.world/ranking/",
+   "group": "main",
+   "status": {
+    "ok": true,
+    "lastChecked": "2026-12-05T03:00:48.411Z",
+    "note": "本次刷新读到 12 条"
+   }
+  },
+  {
+   "biasNote": "主推是我们长期跟踪、价格与套餐逐项核对过、并有合作关系的品牌（见披露），在站内推荐位置顶，但综合评分不因此改变；每家都有月付，先买一个月再说",
+   "entries": [
+    {
+     "name": "星岛梦",
+     "rank": 1,
+     "score": 9.9,
+     "note": "中转 + 部分专线；月付起 ¥8 60GB – 150GB"
+    },
+    {
+     "name": "飞猫云",
+     "rank": 2,
+     "score": 9.8,
+     "note": "中转；月付起 ¥7 50GB – 150GB"
+    },
+    {
+     "name": "暮光网络",
+     "rank": 3,
+     "score": 9.7,
+     "note": "BGP 调度（官网标注）；月付起 ¥20 120GB"
+    },
+    {
+     "name": "微风网络",
+     "rank": 4,
+     "score": 9.6,
+     "note": "中转 + 部分专线；月付起 ¥11.42 100GB – 200GB"
+    },
+    {
+     "name": "大佬云",
+     "rank": 5,
+     "score": 9.5,
+     "note": "中转 + 专线优化；月付起 ¥8 100GB – 600GB"
+    },
+    {
+     "name": "光速云",
+     "rank": 6,
+     "score": 9.4,
+     "note": "中转 + 部分专线；月付起 ¥8.25 59GB – 148GB"
+    },
+    {
+     "name": "二猫云",
+     "rank": 7,
+     "score": 9.3,
+     "note": "三网优化 IEPL + 中转混合；月付起 ¥7.4 60GB – 130GB"
+    },
+    {
+     "name": "无忧链接",
+     "rank": 8,
+     "score": 9.2,
+     "note": "中转 + 部分专线；月付起 ¥6.58 40GB – 100GB"
+    },
+    {
+     "name": "跨界云",
+     "rank": 9,
+     "score": 9.1,
+     "note": "IEPL 专线 + 优化中转；月付起 ¥8 60GB – 1.8TB"
+    },
+    {
+     "name": "宇宙云",
+     "rank": 10,
+     "score": 9,
+     "note": "IEPL 专线 + 中转；月付起 ¥8 60GB – 120GB"
+    }
+   ],
+   "method": "收录76家、推荐43家；默认顺序主推置顶，其余按综合评分；「月付起」是月付等效最低价，¥/GB按主推套餐算；所有数字按官网核于2026-10-15",
+   "sourceDate": "2026年10月版 · 数据核对 2026-10-15",
+   "sourceKey": "jichangl",
+   "sourceName": "机场推荐 76 家",
+   "sourceUrl": "https://jichangl.world/",
+   "group": "main",
+   "status": {
+    "ok": true,
+    "lastChecked": "2026-12-05T03:00:50.458Z",
+    "note": "本次刷新读到 10 条"
+   }
+  },
+  {
+   "biasNote": "本站主推：星岛梦（¥25/月/150GB），其后依次是光速云、二猫云、微风网络、无忧链接、唯兔云、宇宙云，资料分9.5，优惠码nmw888",
+   "entries": [
+    {
+     "name": "星岛梦",
+     "rank": 1,
+     "score": 9.5,
+     "note": "¥25/月 · 150GB；专线"
+    },
+    {
+     "name": "二猫云",
+     "rank": 2,
+     "score": 9.5,
+     "note": "¥20/月 · 130GB；专线"
+    },
+    {
+     "name": "CyberGuard",
+     "rank": 3,
+     "score": 9.5,
+     "note": "¥32/月 · 350GB；专线"
+    },
+    {
+     "name": "微风网络",
+     "rank": 4,
+     "score": 8.7,
+     "note": "¥27/月 · 200GB；专线"
+    },
+    {
+     "name": "龙猫云",
+     "rank": 5,
+     "score": 8.7,
+     "note": "¥15/月 · 100GB；专线"
+    },
+    {
+     "name": "宇宙云",
+     "rank": 6,
+     "score": 8.6,
+     "note": "¥25/月 · 120GB；专线"
+    },
+    {
+     "name": "光速云",
+     "rank": 7,
+     "score": 8.5,
+     "note": "¥23/月 · 148GB；专线"
+    },
+    {
+     "name": "暮光网络",
+     "rank": 8,
+     "score": 8.4,
+     "note": "¥20/月 · 120GB；专线"
+    },
+    {
+     "name": "飞猫云",
+     "rank": 9,
+     "score": 8.4,
+     "note": "¥25/月 · 150GB；专线+中转"
+    },
+    {
+     "name": "EdgeNova",
+     "rank": 10,
+     "score": 8.4,
+     "note": "¥25/月 · 120GB；专线"
+    }
+   ],
+   "method": "公开资料完整的111家机场按同一套公式打分排序，评分只用公开资料计算、公式公开，不是测速结果；共收录145家，111家参与评分；最后一步永远是自己用月付验证",
+   "sourceDate": "2026-11-14 核对",
+   "sourceKey": "jichangk",
+   "sourceName": "机场推荐 111 家",
+   "sourceUrl": "https://jichangk.com/",
+   "group": "main",
+   "status": {
+    "ok": true,
+    "lastChecked": "2026-12-05T03:00:52.615Z",
+    "note": "本次刷新读到 10 条"
+   }
+  },
+  {
+   "biasNote": "住宅/原生IP和独享带宽这两类在售机场里各只剩1家在做（仙路湾、肥猫云）；站内只记录标称值与标称周期，不记录流量是否每月重置；标称流量里可能已含活动翻倍",
+   "entries": [
+    {
+     "name": "自由猫",
+     "rank": 1,
+     "score": null,
+     "note": "不限时包+低价入门+多设备；8 档 / ¥8"
+    },
+    {
+     "name": "瑶瑶领先",
+     "rank": 2,
+     "score": null,
+     "note": "大流量月付≥1TB+低价入门+多设备；4 档 / ¥9.9"
+    },
+    {
+     "name": "仙路湾",
+     "rank": 3,
+     "score": null,
+     "note": "住宅/原生IP+不限时包+低价入门+多设备；9 档 / ¥9.9"
+    },
+    {
+     "name": "SS-ID",
+     "rank": 4,
+     "score": null,
+     "note": "—；7 档 / ¥20"
+    },
+    {
+     "name": "Cyberguard",
+     "rank": 5,
+     "score": null,
+     "note": "不限时包+大流量月付≥1TB+多设备；7 档 / ¥32"
+    },
+    {
+     "name": "酷酷云",
+     "rank": 6,
+     "score": null,
+     "note": "多设备；4 档 / ¥20"
+    },
+    {
+     "name": "红杏云",
+     "rank": 7,
+     "score": null,
+     "note": "不限时包+大流量月付≥1TB+多设备；6 档 / ¥20"
+    },
+    {
+     "name": "肥猫云",
+     "rank": 8,
+     "score": null,
+     "note": "独享带宽+大流量月付≥1TB+多设备；6 档 / ¥20"
+    },
+    {
+     "name": "MESL",
+     "rank": 9,
+     "score": null,
+     "note": "大流量月付≥1TB+多设备；10 档 / ¥35"
+    },
+    {
+     "name": "E-IX",
+     "rank": 10,
+     "score": null,
+     "note": "大流量月付≥1TB+多设备；6 档 / ¥35"
+    },
+    {
+     "name": "BoostNet",
+     "rank": 11,
+     "score": null,
+     "note": "大流量月付≥1TB+多设备；5 档 / ¥200"
+    },
+    {
+     "name": "getcloud",
+     "rank": 12,
+     "score": null,
+     "note": "—；3 档 / ¥99"
+    },
+    {
+     "name": "闪狐云",
+     "rank": 13,
+     "score": null,
+     "note": "多设备；4 档 / ¥20"
+    },
+    {
+     "name": "FlyingBird",
+     "rank": 14,
+     "score": null,
+     "note": "不限时包+低价入门+多设备；7 档 / ¥15"
+    },
+    {
+     "name": "夜煞云",
+     "rank": 15,
+     "score": null,
+     "note": "不限时包+低价入门+多设备；5 档 / ¥10"
+    },
+    {
+     "name": "大象网络",
+     "rank": 16,
+     "score": null,
+     "note": "不限时包+低价入门+多设备；4 档 / ¥12"
+    },
+    {
+     "name": "贝贝云",
+     "rank": 17,
+     "score": null,
+     "note": "—；5 档 / ¥99.9"
+    },
+    {
+     "name": "悠兔",
+     "rank": 18,
+     "score": null,
+     "note": "—；6 档 / ¥199"
+    },
+    {
+     "name": "一枝红杏",
+     "rank": 19,
+     "score": null,
+     "note": "多设备；2 档 / ¥99"
+    }
+   ],
+   "method": "站内套餐库2026-11-09快照，26家机场、156个套餐；状态为下线或异常的7家不计入在售，实际可售19家；先不比价格，按线路标签、标称流量、设备数、计费周期切出六类产品线（住宅/原生IP、独享带宽、不限时流量包、大流量月付≥1TB、低价入门≤¥15、多设备≥10台）",
+   "sourceDate": "2026-11-09 快照",
+   "sourceKey": "fanqiangdao",
+   "sourceName": "翻墙岛产品线横评",
+   "sourceUrl": "https://fanqiangdao.com/post/airport-product-line-substitution-review-2026/",
+   "group": "other",
+   "status": {
+    "ok": true,
+    "lastChecked": "2026-12-05T03:00:54.608Z",
+    "note": "本次刷新读到 19 条"
+   }
+  },
+  {
+   "biasNote": "星岛梦是本站合作机场、站长主推，在本站各榜单固定排第一，这个位置不由综合评分决定；它不符合本榜入选条件，所以不在下方13家名单里",
+   "entries": [
+    {
+     "name": "E-IX 云加速",
+     "rank": 1,
+     "score": 8.3,
+     "note": "全专线；¥75 / 月 ¥16.6 / 85GB"
+    },
+    {
+     "name": "Bitz Net",
+     "rank": 2,
+     "score": 8.8,
+     "note": "全专线；¥69.99 起 ¥40 / 400GB"
+    },
+    {
+     "name": "Bridge the Wise 智者建桥",
+     "rank": 3,
+     "score": 7.8,
+     "note": "专线+中转；¥64.7 / 月 ¥64.7 / 200GB"
+    },
+    {
+     "name": "Kuromis 库洛米",
+     "rank": 4,
+     "score": 8.8,
+     "note": "全专线；¥40 / 月 ¥45 / 200GB"
+    },
+    {
+     "name": "MESL Cloud",
+     "rank": 5,
+     "score": 8.5,
+     "note": "全专线；¥50 / 月 ¥50 / 200GB"
+    },
+    {
+     "name": "一枝红杏加速器",
+     "rank": 6,
+     "score": 8.5,
+     "note": "专线+中转；¥99 起 ¥8.25 / 100GB"
+    },
+    {
+     "name": "TAG",
+     "rank": 7,
+     "score": 8.8,
+     "note": "全专线；¥114 / 月 ¥114 / 500GB"
+    },
+    {
+     "name": "AmyTelecom",
+     "rank": 8,
+     "score": 8.9,
+     "note": "全专线；¥57.75 / 月 ¥57.75 / 300GB"
+    },
+    {
+     "name": "WgetCloud",
+     "rank": 9,
+     "score": 7.8,
+     "note": "全专线；¥297 / 90 天 ¥99 / 230GB"
+    },
+    {
+     "name": "悠兔",
+     "rank": 10,
+     "score": 8.2,
+     "note": "专线+中转；¥39 / 月 ¥39 / 150GB"
+    },
+    {
+     "name": "BoostNet",
+     "rank": 11,
+     "score": 7.6,
+     "note": "专线+中转；¥49 / 月 ¥49 / 200GB"
+    },
+    {
+     "name": "Just My Socks（搬瓦工 JMS）",
+     "rank": 12,
+     "score": 7.9,
+     "note": "专线+中转；¥42 / 月 ¥42 / 500GB"
+    },
+    {
+     "name": "Nexitally 奶昔",
+     "rank": 13,
+     "score": 8.6,
+     "note": "全专线；¥111.87 / 月 ¥111.87 / 500GB"
+    }
+   ],
+   "method": "入选条件：入门月付不低于¥39，或者没有月付入口；且不是中转线路；按实测覆盖的全球落地节点地区数从多到少排列，同数按运营年限从长到短；综合评分由公开公式根据套餐资料算出，不是测速结果",
+   "sourceDate": "实测校验 2026-11-28",
+   "sourceKey": "haojichang",
+   "sourceName": "高端机场榜",
+   "sourceUrl": "https://www.haojichang.top/tuijian/gaoduan/",
+   "group": "other",
+   "status": {
+    "ok": true,
+    "lastChecked": "2026-12-05T03:00:56.470Z",
+    "note": "本次刷新读到 13 条"
+   }
+  },
+  {
+   "biasNote": "速查表口径；悠兔“含住宅 IP”与翻墙岛 11 月快照矛盾，见分歧",
+   "entries": [
+    {
+     "name": "仙路湾",
+     "note": "跨境电商多账号：¥9.9/50G",
+     "rank": 1,
+     "score": null
+    },
+    {
+     "name": "Now 加速",
+     "note": "多国原生家宽：¥10/30G",
+     "rank": 2,
+     "score": null
+    },
+    {
+     "name": "悠兔",
+     "note": "称含住宅 IP：¥39/150G（存疑）",
+     "rank": 3,
+     "score": null
+    }
+   ],
+   "method": "按 5 类场景各推 2–3 家；共 21 家。下为与住宅 IP 相关的速查条目",
+   "sourceDate": "2026-09-09 文、2026-11-01 状态更新",
+   "sourceKey": "kuajintong",
+   "sourceName": "跨进通场景速查",
+   "sourceUrl": "https://link.kuajintong.com/posts/page/3/",
+   "group": "other",
+   "status": {
+    "ok": true,
+    "lastChecked": "2026-12-05T03:00:58.692Z",
+    "note": "仙路湾评测页已读，仙路湾一条已按评测页核对"
+   }
+  },
+  {
+   "biasNote": "该指南不打分，按场景推荐；本页对部分品牌开业年份的表述与其他榜单不一致（如光速云写开业6年、星岛梦写5年），以各榜单原文为准",
+   "entries": [
+    {
+     "name": "速界",
+     "rank": 1,
+     "score": null,
+     "note": "纯 IEPL 物理专线；25.0 元/月 150GB；标配原生住宅宽带池"
+    },
+    {
+     "name": "光速云",
+     "rank": 2,
+     "score": null,
+     "note": "纯 IEPL 企业专线；90.0 元/年 59GB/月；优质原生 ISP 落地池"
+    },
+    {
+     "name": "宇宙云",
+     "rank": 3,
+     "score": null,
+     "note": "纯 IEPL 专线中转；14.9 元/月 100GB；配备大厂原生落地节点"
+    },
+    {
+     "name": "唯兔云",
+     "rank": 4,
+     "score": null,
+     "note": "纯 IEPL 专线中转；14.9 元/月 100GB；全球多地原生节点"
+    },
+    {
+     "name": "一翻云",
+     "rank": 5,
+     "score": null,
+     "note": "纯 IEPL 高速专线；20.0 元/月 150GB；高清流媒体原生解锁"
+    },
+    {
+     "name": "灵猫网络",
+     "rank": 6,
+     "score": null,
+     "note": "纯 IEPL 专线中转；19.0 元/月 150GB；支持流媒体原生解锁"
+    },
+    {
+     "name": "飞猫云",
+     "rank": 7,
+     "score": null,
+     "note": "纯 IEPL 专线中转；85.0 元/年 50GB/月；全平台一键自研客户端"
+    },
+    {
+     "name": "星岛梦",
+     "rank": 8,
+     "score": null,
+     "note": "纯 IEPL 企业专线；25.0 元/50GB 按量；企业级原生商宽落地"
+    },
+    {
+     "name": "极连云",
+     "rank": 9,
+     "score": null,
+     "note": "纯 IEPL 企业专线；18.0 元/月 100GB；全球节点原生分流"
+    },
+    {
+     "name": "U1S1",
+     "rank": 10,
+     "score": null,
+     "note": "纯 IEPL 物理专线；20.0 元/月 120GB；主流地区原生流媒体"
+    },
+    {
+     "name": "二猫云",
+     "rank": 11,
+     "score": null,
+     "note": "纯 IEPL 物理专线；20.0 元/月 130GB；全节点 VLESS 协议支持"
+    },
+    {
+     "name": "XXYUN",
+     "rank": 12,
+     "score": null,
+     "note": "BGP 三网优化中继；9.99 元/月 100GB；基础流媒体解锁"
+    }
+   ],
+   "method": "结合2026年9月最新的一线网络监控与压力测试数据，对10余家主流服务商做横向实测对比；选型法则：看用途定架构、看预算选周期、看风控定落地；本页为横向对比大表，非总排名",
+   "sourceDate": "2026-09",
+   "sourceKey": "airporttuijian",
+   "sourceName": "机场推荐·住宅/家宽指南",
+   "sourceUrl": "https://www.airporttuijian.com/wiki/residential-airport-guide/",
+   "group": "other",
+   "status": {
+    "ok": true,
+    "lastChecked": "2026-12-05T03:01:00.749Z",
+    "note": "本次刷新读到 12 条"
+   }
+  },
+  {
+   "biasNote": "月付价和年付折算价不能直接比较；表中价格和流量来自品牌资料，可能随时调整，下单前打开官网套餐页再核对一次",
+   "entries": [
+    {
+     "name": "光速云",
+     "rank": 2,
+     "score": 8.6,
+     "note": "¥17 /月 月付 110GB；专线"
+    },
+    {
+     "name": "SOGO云",
+     "rank": 3,
+     "score": 7.4,
+     "note": "¥25 /月 月付 150GB；专线"
+    },
+    {
+     "name": "唯兔云",
+     "rank": 6,
+     "score": 7.4,
+     "note": "¥14.9 /月 月付 100GB；未标注专线"
+    },
+    {
+     "name": "二猫云",
+     "rank": 7,
+     "score": 8.9,
+     "note": "¥20 /月 月付 130GB；专线"
+    },
+    {
+     "name": "宇宙云",
+     "rank": 8,
+     "score": 8.7,
+     "note": "¥14.9 /月 月付 100GB；专线"
+    },
+    {
+     "name": "WgetCloud",
+     "rank": 9,
+     "score": 9.3,
+     "note": "¥79 /月 月付 100GB；专线"
+    },
+    {
+     "name": "TAG",
+     "rank": 10,
+     "score": 9.1,
+     "note": "¥114 /月 月付 500GB；专线"
+    },
+    {
+     "name": "MESL",
+     "rank": 11,
+     "score": 8.8,
+     "note": "¥50 /月 月付 100GB；专线"
+    },
+    {
+     "name": "Nexitally",
+     "rank": 12,
+     "score": 8.7,
+     "note": "¥74.55 /月 月付 100GB；专线"
+    },
+    {
+     "name": "TNTCloud",
+     "rank": 13,
+     "score": 8.6,
+     "note": "¥20 /月 月付 110GB；专线"
+    },
+    {
+     "name": "龙猫云",
+     "rank": 14,
+     "score": 8.5,
+     "note": "¥15 /月 月付 100GB；专线"
+    },
+    {
+     "name": "肯の机",
+     "rank": 16,
+     "score": 8.4,
+     "note": "¥40 /月 月付 100GB；专线"
+    }
+   ],
+   "method": "只收录真实月付价的品牌，不包含“约7元/月”这类年付折算价；价格、流量、线路来自品牌资料（以官网为准），测速信息来自本站保存的截图（单次快照）；收录75家，本页展开12家",
+   "sourceDate": "最近更新 2026-11-07",
+   "sourceKey": "yuefu",
+   "sourceName": "月付机场推荐榜",
+   "sourceUrl": "https://jichangz.world/recommend/monthly/",
+   "group": "main",
+   "status": {
+    "ok": true,
+    "lastChecked": "2026-12-05T03:01:02.649Z",
+    "note": "本次刷新读到 12 条"
+   }
+  },
+  {
+   "biasNote": "SOGO云为站长主推，固定第一；其余按本页标准排序",
+   "entries": [
+    {
+     "name": "SOGO云",
+     "rank": 1,
+     "score": 9.4,
+     "note": "IPLC 专线；折合 ¥8.2/月 60GB/月"
+    },
+    {
+     "name": "飞猫云",
+     "rank": 2,
+     "score": 9.1,
+     "note": "IPLC 专线；折合 ¥7.0/月 50GB/月"
+    },
+    {
+     "name": "暮光",
+     "rank": 3,
+     "score": 8.8,
+     "note": "IPLC 专线（年付版） / BGP + 专线出口；折合 ¥9.1/月 70GB/月"
+    },
+    {
+     "name": "微风",
+     "rank": 4,
+     "score": 8.8,
+     "note": "IPLC 专线；折合 ¥8.3/月 60GB/月"
+    },
+    {
+     "name": "大佬云",
+     "rank": 5,
+     "score": 8.7,
+     "note": "IPLC 专线 / IEPL 专线；折合 ¥8.0/月 60GB/月"
+    },
+    {
+     "name": "宇宙云",
+     "rank": 6,
+     "score": 8.5,
+     "note": "IEPL 专线；折合 ¥8.0/月 60GB/月"
+    },
+    {
+     "name": "光速云",
+     "rank": 7,
+     "score": 8.5,
+     "note": "IEPL 专线 / IPLC 专线（年付版）；折合 ¥8.3/月 69GB/月"
+    },
+    {
+     "name": "二猫云",
+     "rank": 8,
+     "score": 8.4,
+     "note": "IEPL 专线；折合 ¥8.0/月 60GB/月"
+    },
+    {
+     "name": "星岛梦",
+     "rank": 9,
+     "score": 8.5,
+     "note": "IEPL 专线 / IPLC 专线；折合 ¥8.0/月 60GB/月"
+    },
+    {
+     "name": "一翻云",
+     "rank": 10,
+     "score": 8.2,
+     "note": "IEPL 专线；折合 ¥8.2/月 60GB/月"
+    },
+    {
+     "name": "Firefly",
+     "rank": 11,
+     "score": 8,
+     "note": "IPLC 专线；折合 ¥8.0/月 60GB/月"
+    },
+    {
+     "name": "无忧",
+     "rank": 12,
+     "score": 8,
+     "note": "IPLC 专线 / IEPL 专线；折合 ¥6.6/月 50GB/月"
+    },
+    {
+     "name": "速界",
+     "rank": 13,
+     "score": 7.9,
+     "note": "IPLC 专线；折合 ¥7.5/月 70GB/月"
+    },
+    {
+     "name": "快狸",
+     "rank": 14,
+     "score": 7.8,
+     "note": "IEPL 专线；折合 ¥10.0/月 30GB/月"
+    },
+    {
+     "name": "边缘节点",
+     "rank": 15,
+     "score": 7.9,
+     "note": "IPLC 专线；折合 ¥8.2/月 45GB/月"
+    },
+    {
+     "name": "梯子云",
+     "rank": 16,
+     "score": 7.8,
+     "note": "中转 / BGP / IEPL 专线；折合 ¥7.4/月 60GB/月"
+    },
+    {
+     "name": "飞V",
+     "rank": 17,
+     "score": 7.8,
+     "note": "BGP / 专线；折合 ¥8.3/月 65GB/月"
+    },
+    {
+     "name": "隐形人",
+     "rank": 18,
+     "score": 7.7,
+     "note": "IEPL 专线 / BGP + 专线出口；折合 ¥9.1/月 80GB/月"
+    },
+    {
+     "name": "光年梯",
+     "rank": 19,
+     "score": 7.7,
+     "note": "IPLC 专线；折合 ¥7.4/月 50GB/月"
+    },
+    {
+     "name": "浪网",
+     "rank": 20,
+     "score": 7.5,
+     "note": "BGP / 专线出口；折合 ¥9.9/月 80GB/月"
+    },
+    {
+     "name": "灵动云",
+     "rank": 21,
+     "score": 7.4,
+     "note": "IEPL 专线；折合 ¥8.3/月 70GB/月"
+    },
+    {
+     "name": "唯兔云",
+     "rank": 22,
+     "score": 7.3,
+     "note": "IPLC 专线 / IEPL 专线（年付加强版）；折合 ¥6.7/月 45GB/月"
+    },
+    {
+     "name": "闪跃",
+     "rank": 23,
+     "score": 7.2,
+     "note": "IPLC 专线；折合 ¥8.0/月 60GB/月"
+    },
+    {
+     "name": "灵猫",
+     "rank": 24,
+     "score": 7.2,
+     "note": "IPLC 专线；折合 ¥7.1/月 45GB/月"
+    },
+    {
+     "name": "跨界",
+     "rank": 25,
+     "score": 7.1,
+     "note": "IPLC 专线；折合 ¥8.0/月 60GB/月"
+    },
+    {
+     "name": "极连云",
+     "rank": 26,
+     "score": 7,
+     "note": "IPLC 专线；折合 ¥8.0/月 60GB/月"
+    },
+    {
+     "name": "可信云",
+     "rank": 27,
+     "score": 7,
+     "note": "IEPL 专线；折合 ¥8.0/月 60GB/月"
+    },
+    {
+     "name": "全球云",
+     "rank": 28,
+     "score": 6.8,
+     "note": "IPLC 专线（年付版） / BGP + 专线出口；折合 ¥8.3/月 60GB/月"
+    },
+    {
+     "name": "U1S1",
+     "rank": 29,
+     "score": 6.8,
+     "note": "BGP / IEPL 专线出口；折合 ¥8.0/月 60GB/月"
+    }
+   ],
+   "method": "29家在榜，五维评分（稳定、速度、价格、解锁、售后）；SOGO云为站长主推，固定第一；其余按本页标准排序；价格核于2026-12-01",
+   "sourceDate": "2026年12月更新，价格核于2026-12-01",
+   "sourceKey": "clashjichang",
+   "sourceName": "Clash机场排行榜",
+   "sourceUrl": "https://clashjichang.com.cn/jichang-paihangbang/",
+   "group": "main",
+   "status": {
+    "ok": true,
+    "lastChecked": "2026-12-05T03:01:04.631Z",
+    "note": "本次刷新读到 29 条"
+   }
+  },
+  {
+   "biasNote": "该站不打分；Skylumo已于2026-11-18永久下架，不在候选库、分场景榜单与推荐列表中；部分品牌可能获得返佣，已单独披露商业关系",
+   "entries": [
+    {
+     "name": "WgetCloud",
+     "note": "证据等级：公开信息整理；风险等级：中；适合日常主力、AI与办公",
+     "rank": 1,
+     "score": null
+    },
+    {
+     "name": "Nexitally 奶昔",
+     "note": "证据等级：待复测；风险等级：中；适合高端中转线路与流媒体候选",
+     "rank": 2,
+     "score": null
+    },
+    {
+     "name": "TAG",
+     "note": "证据等级：实测；风险等级：中；适合多地区覆盖与冷门地区",
+     "rank": 3,
+     "score": null
+    },
+    {
+     "name": "MESL",
+     "note": "证据等级：实测；风险等级：中；适合专线主力、AI与YouTube 4K",
+     "rank": 4,
+     "score": null
+    },
+    {
+     "name": "网际快车",
+     "note": "证据等级：公开信息整理；风险等级：中；适合AI工具与原生住宅IP",
+     "rank": 5,
+     "score": null
+    },
+    {
+     "name": "AmyTelecom",
+     "note": "证据等级：待复测；风险等级：中；适合高端线路与主流地区",
+     "rank": 6,
+     "score": null
+    },
+    {
+     "name": "Kuromis",
+     "note": "证据等级：公开信息整理；风险等级：中-高；适合短周期观察与备用",
+     "rank": 7,
+     "score": null
+    },
+    {
+     "name": "FlowerCloud",
+     "note": "证据等级：公开信息整理；风险等级：中；适合日常主力与备用",
+     "rank": 8,
+     "score": null
+    },
+    {
+     "name": "YToo",
+     "note": "证据等级：实测；风险等级：中；适合多地区与备用",
+     "rank": 9,
+     "score": null
+    },
+    {
+     "name": "ImmTelecom",
+     "note": "证据等级：公开信息整理；风险等级：中-高；适合多地区节点、AI与流媒体按节点使用",
+     "rank": 10,
+     "score": null
+    },
+    {
+     "name": "Just My Socks",
+     "note": "证据等级：待复测；风险等级：中；适合长期运营背景、月付试用与多地区线路候选",
+     "rank": 11,
+     "score": null
+    },
+    {
+     "name": "良心云",
+     "note": "证据等级：待复测；风险等级：高；适合低价大流量备用、短期观察",
+     "rank": 12,
+     "score": null
+    },
+    {
+     "name": "狗狗加速",
+     "note": "证据等级：待复测；风险等级：中-高；适合免费试用后短期备用",
+     "rank": 13,
+     "score": null
+    },
+    {
+     "name": "赔钱机场",
+     "note": "证据等级：实测；风险等级：高；适合极低价临时备用、不限时流量观察",
+     "rank": 14,
+     "score": null
+    },
+    {
+     "name": "喵喵网络",
+     "note": "证据等级：公开信息整理；风险等级：高；适合小额短期备用与Hysteria2兼容性观察",
+     "rank": 15,
+     "score": null
+    },
+    {
+     "name": "Bitz Net",
+     "note": "证据等级：公开信息整理；风险等级：中；适合原生IP、AI与流媒体",
+     "rank": 16,
+     "score": null
+    }
+   ],
+   "method": "按AI、流媒体和低价备用场景查看分场景榜单；先看证据等级与最后验证日期：实测>公开信息整理>待复测；没有标记为「实测」的项目表示本站还没有完成独立晚高峰、AI登录或流媒体播放复测；该站不打分",
+   "sourceDate": "更新 2026-11-18",
+   "sourceKey": "mofa",
+   "sourceName": "魔法上网指南榜单中心",
+   "sourceUrl": "https://mofa.gg/guide/airports-index",
+   "group": "other",
+   "status": {
+    "ok": false,
+    "lastChecked": "2026-12-05T03:01:06.649Z",
+    "note": "索引页仅列出 9 个评测链接，少于已收录数，解析不完整，未写回，旧数据保留"
+   }
+  },
+  {
+   "biasNote": "曾被质疑排名过于完美、与仙路湾风险信息有出入，口碑存疑，仅作来源展示，不参与综合榜计分",
+   "entries": [
+    {
+     "name": "大象网络",
+     "rank": 1,
+     "score": 94.02,
+     "note": "月付 ¥19；观察 260 天；正常"
+    },
+    {
+     "name": "Now加速·家宽机场",
+     "rank": 2,
+     "score": 88.81,
+     "note": "月付 ¥15；观察 203 天；正常"
+    },
+    {
+     "name": "枫叶Maplerelay",
+     "rank": 3,
+     "score": 85.52,
+     "note": "月付 ¥5；观察 78 天；正常"
+    },
+    {
+     "name": "轻语机场",
+     "rank": 4,
+     "score": 85.24,
+     "note": "月付 ¥10；观察 47 天；正常"
+    },
+    {
+     "name": "Here云-稳定专线家宽",
+     "rank": 5,
+     "score": 85.16,
+     "note": "月付 ¥25；观察 50 天；正常"
+    },
+    {
+     "name": "仙路湾",
+     "rank": 6,
+     "score": 84.97,
+     "note": "月付 ¥10；观察 203 天；正常"
+    },
+    {
+     "name": "极速Cloud",
+     "rank": 7,
+     "score": 83.08,
+     "note": "月付 ¥15；观察 155 天；正常"
+    },
+    {
+     "name": "锦云",
+     "rank": 8,
+     "score": 82.92,
+     "note": "月付 ¥4.80；观察 174 天；正常"
+    },
+    {
+     "name": "极速云机场",
+     "rank": 9,
+     "score": 82.42,
+     "note": "月付 ¥15.99；观察 210 天；正常"
+    },
+    {
+     "name": "云界线",
+     "rank": 10,
+     "score": 81.65,
+     "note": "月付 ¥19.88；观察 28 天；正常"
+    },
+    {
+     "name": "可达加速器",
+     "rank": 11,
+     "score": 81.62,
+     "note": "月付 ¥20；观察 184 天；正常"
+    },
+    {
+     "name": "神行加速",
+     "rank": 12,
+     "score": 80.63,
+     "note": "月付 ¥19.88；观察 28 天；正常"
+    },
+    {
+     "name": "鲤云",
+     "rank": 13,
+     "score": 80.18,
+     "note": "月付 ¥4；观察 127 天；正常"
+    },
+    {
+     "name": "闪电鼠",
+     "rank": 14,
+     "score": 79.65,
+     "note": "月付 ¥19.88；观察 33 天；正常"
+    },
+    {
+     "name": "秒秒云",
+     "rank": 15,
+     "score": 79.61,
+     "note": "月付 ¥7.20；观察 172 天；正常"
+    },
+    {
+     "name": "九云",
+     "rank": 16,
+     "score": 79.58,
+     "note": "月付 ¥6；观察 88 天；正常"
+    },
+    {
+     "name": "熊猫cloud",
+     "rank": 17,
+     "score": 78.96,
+     "note": "月付 ¥4.80；观察 130 天；正常"
+    },
+    {
+     "name": "大佬云",
+     "rank": 18,
+     "score": 78.39,
+     "note": "月付 ¥19.99；观察 28 天；正常"
+    },
+    {
+     "name": "环球梯",
+     "rank": 19,
+     "score": 78.32,
+     "note": "月付 ¥19；观察 28 天；正常"
+    },
+    {
+     "name": "小明Cloud",
+     "rank": 20,
+     "score": 78.16,
+     "note": "月付 ¥3；观察 22 天；正常"
+    }
+   ],
+   "method": "全量机场榜单，按分数排名；含状态、月付、观察时长、服务能力（支付/客户端/地区/年付/TG群）与测评报告；资料变更经OpenTimestamps核验",
+   "sourceDate": "2026-12-02 核对",
+   "sourceKey": "gaterank",
+   "sourceName": "GateRank全量榜",
+   "sourceUrl": "https://gate-rank.com/rankings/all",
+   "group": "other",
+   "status": {
+    "ok": true,
+    "lastChecked": "2026-12-05T03:01:08.709Z",
+    "note": "本次刷新读到 20 条"
+   }
+  },
+  {
+   "biasNote": "文案模板雷同、信息可疑、收进其他；该站无评分、无价格、无方法论说明，各条目描述文字完全相同",
+   "entries": [
+    {
+     "name": "二猫云",
+     "note": "优质中转专线；文案：拥有家宽节点与原生节点，全解锁流媒体",
+     "rank": 1,
+     "score": null
+    },
+    {
+     "name": "宇宙云",
+     "note": "优质中转专线；文案与首名完全相同",
+     "rank": 2,
+     "score": null
+    },
+    {
+     "name": "sogo云",
+     "note": "优质中转专线；文案与首名完全相同",
+     "rank": 3,
+     "score": null
+    },
+    {
+     "name": "flybit",
+     "note": "优质中转专线；文案与首名完全相同",
+     "rank": 4,
+     "score": null
+    },
+    {
+     "name": "光速云",
+     "note": "优质中转专线；文案与首名完全相同",
+     "rank": 5,
+     "score": null
+    },
+    {
+     "name": "一翻云",
+     "note": "优质中转专线；文案与首名完全相同",
+     "rank": 6,
+     "score": null
+    },
+    {
+     "name": "唯兔云",
+     "note": "优质中转专线；文案与首名完全相同",
+     "rank": 7,
+     "score": null
+    },
+    {
+     "name": "星梦岛",
+     "note": "优质中转专线；文案与首名完全相同（星岛梦的异写）",
+     "rank": 8,
+     "score": null
+    },
+    {
+     "name": "1u1s",
+     "note": "优质中转专线；文案与首名完全相同",
+     "rank": 9,
+     "score": null
+    },
+    {
+     "name": "龙猫云",
+     "note": "优质中转专线；文案与首名完全相同",
+     "rank": 10,
+     "score": null
+    },
+    {
+     "name": "光年梯",
+     "note": "优质中转专线；文案与首名完全相同",
+     "rank": 11,
+     "score": null
+    },
+    {
+     "name": "大哥云",
+     "note": "优质中转专线；文案与首名完全相同",
+     "rank": 12,
+     "score": null
+    },
+    {
+     "name": "极连云",
+     "note": "优质中转专线；文案与首名完全相同",
+     "rank": 13,
+     "score": null
+    },
+    {
+     "name": "飞猫云",
+     "note": "优质中转专线；文案与首名完全相同",
+     "rank": 14,
+     "score": null
+    },
+    {
+     "name": "全球云",
+     "note": "优质中转专线；文案与首名完全相同",
+     "rank": 15,
+     "score": null
+    }
+   ],
+   "method": "首页按推荐顺序列出清单（前三名以奖牌标注），未公布评分与排名方法。下为页面顺序前 15 家",
+   "sourceDate": "2026-11-12 抓取快照（页面未标注更新日期）",
+   "sourceKey": "jichangcn",
+   "sourceName": "机长CN机场推荐清单",
+   "sourceUrl": "https://jichangcn.cc/",
+   "group": "other",
+   "status": {
+    "ok": false,
+    "lastChecked": "2026-12-05T03:01:10.805Z",
+    "note": "抓取失败：TypeError: terminated，旧数据保留"
+   }
+  }
+ ],
+ "refreshLog": [
+  {
+   "id": 7,
+   "createdAt": "2026-12-05T03:01:12.306Z",
+   "trigger": "manual",
+   "status": "success",
+   "note": "本次刷新读到 11/13 个来源；价格更新 1 处：宇宙云 月付价 14.9→25 / 120GB（机场X榜单）；综合分重算 5 家、保留 22 家；未写回：mofa：仅读到 9 个评测链接，解析不完整，未写回；jichangcn：抓取失败（TypeError: terminated），旧数据保留；榜单中有但本站未收录的供应商（仅记录，未自动入库）：WgetCloud（机场通天梯榜 #9，未收录）；Nexitally（机场通天梯榜 #12，未收录）；大佬云（机场推荐 76 家 #5，未收录）；跨界云（机场推荐 76 家 #9，未收录）；CyberGuard（机场推荐 111 家 #3，未收录）；龙猫云（机场推荐 111 家 #5，未收录）"
+  },
+  {
+   "createdAt": "2026-12-04T15:42:12.395Z",
+   "id": 6,
+   "note": "本次手动刷新读到11个来源：机场X、机场通天梯榜、机场推荐76家、机场推荐111家、翻墙岛横评、高端机场榜、住宅/家宽指南、月付榜、GateRank、Clash榜、魔法指南；仙路湾评测页用于更新仙路湾一条。机长CN（jichangcn.cc）本次打开显示域名待售页、无任何榜单数据，已跳过该来源未写回。",
+   "status": "success",
+   "trigger": "manual"
+  },
+  {
+   "createdAt": "2026-12-04T15:39:29.475Z",
+   "id": 5,
+   "note": "已开始重新读取各榜单来源页，完成后榜单会自动更新",
+   "status": "started",
+   "trigger": "manual"
+  },
+  {
+   "createdAt": "2026-12-02T13:36:47.500Z",
+   "id": 4,
+   "note": "本次手动刷新读到全部13个页面：机场X、机场通天梯榜、机场推荐76家、机场推荐111家、翻墙岛横评、高端机场榜、住宅/家宽指南、跨进通仙路湾评测、月付榜、GateRank、Clash机场榜、魔法上网指南、机长CN；写回12条来源榜单与21家机场的价格、周期、线路与风险信息，无页面读不到。",
+   "status": "success",
+   "trigger": "manual"
+  },
+  {
+   "createdAt": "2026-12-02T13:34:42.791Z",
+   "id": 3,
+   "note": "已开始重新读取各榜单来源页，完成后榜单会自动更新",
+   "status": "started",
+   "trigger": "manual"
+  },
+  {
+   "createdAt": "2026-12-02T11:54:27.798Z",
+   "id": 2,
+   "note": "9个页面全部读到并更新：8个榜单来源已写回（含新增月付机场推荐榜），仙路湾一条用跨进通2026-12-01评测更新；无页面读不到。价格、名次、周期与网址均按各页现行内容核对，多来源口径不一致处已在字段内注明。",
+   "status": "success",
+   "trigger": "manual"
+  },
+  {
+   "createdAt": "2026-12-02T11:52:25.089Z",
+   "id": 1,
+   "note": "已开始重新读取各榜单来源页，完成后榜单会自动更新",
+   "status": "started",
+   "trigger": "manual"
+  }
+ ]
+}
