@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-07T11:10:10.475Z",
+ "updatedAt": "2026-12-09T05:00:25Z",
  "autoRefreshEnabled": true,
  "providers": [
   {
@@ -1548,6 +1548,160 @@
     "住宅IP"
    ],
    "trafficGb": null,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 5,
+     "score": 9.5,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 5,
+     "score": 8.7,
+     "sourceName": "Clash机场排行榜"
+    }
+   ],
+   "bestFor": "多档套餐、想按流量选档的人",
+   "category": "general",
+   "compositeScore": null,
+   "cons": "2026年9月才上线的新站；官网是轮换的面板子域，链接不稳定",
+   "devices": "未核实",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": true,
+   "id": 88,
+   "ipIntro": "套餐档位多，100–600GB；官网为轮换面板子域",
+   "lineType": "中转 + 专线优化；IPLC 专线 / IEPL 专线",
+   "listAppearances": [
+    {
+     "rank": 5,
+     "score": 9.5,
+     "sourceName": "机场推荐 76 家"
+    },
+    {
+     "rank": 5,
+     "score": 8.7,
+     "sourceName": "Clash机场排行榜"
+    }
+   ],
+   "name": "大佬云",
+   "perGb": 0.2,
+   "priceCny": 19.99,
+   "priceText": "月付¥19.99/月 100GB（财云）；初云 ¥25/150GB、凌云 ¥43/300GB、御云 ¥73/600GB；年付小包 ¥96/年 60GB；优惠码 dly88 打8折，到12月30日",
+   "pros": "机场推荐 76 家第5名；多档套餐，单价约¥0.2/GB",
+   "rankReason": "",
+   "refund": "未核实，下单前需直接问客服",
+   "regions": "",
+   "residential": 0,
+   "riskNote": "新站，别和老牌大哥云搞混；价格为11月榜单摘要，下单前以官网结算页为准",
+   "safetyScore": null,
+   "sourceDate": "2026-11 榜单摘要",
+   "sourceName": "机场推荐 76 家",
+   "sourceUrl": "https://jichangl.world/",
+   "tags": [
+    "新站"
+   ],
+   "trafficGb": 100,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 9,
+     "score": 9.1,
+     "sourceName": "机场推荐 76 家"
+    }
+   ],
+   "bestFor": "不限设备、要 IPLC 专线的人",
+   "category": "general",
+   "compositeScore": null,
+   "cons": "官网只有一个 jichangk 给的 vip02.kuajieaff.com，对方自己标了未核实",
+   "devices": "未核实",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": false,
+   "id": 89,
+   "ipIntro": "IPLC，不限速不限设备",
+   "lineType": "IEPL 专线 + 优化中转",
+   "listAppearances": [
+    {
+     "rank": 9,
+     "score": 9.1,
+     "sourceName": "机场推荐 76 家"
+    }
+   ],
+   "name": "跨界云",
+   "perGb": 0.17,
+   "priceCny": 20,
+   "priceText": "月付¥20/月 120GB（轻云主打）；IPLC，不限速不限设备",
+   "pros": "IPLC专线，不限速不限设备；轻云 ¥20/120GB主打",
+   "rankReason": "",
+   "refund": "未核实，下单前需直接问客服",
+   "regions": "",
+   "residential": 0,
+   "riskNote": "机场推荐 111 家第13名，资料分8.2；价格为11月榜单摘要，下单前以官网结算页为准",
+   "safetyScore": null,
+   "sourceDate": "2026-11 榜单摘要",
+   "sourceName": "机场推荐 76 家",
+   "sourceUrl": "https://jichangl.world/",
+   "tags": [
+    "IPLC",
+    "不限设备"
+   ],
+   "trafficGb": 120,
+   "yearsActive": null
+  },
+  {
+   "allAppearances": [
+    {
+     "rank": 5,
+     "score": 8.7,
+     "sourceName": "机场推荐 111 家"
+    },
+    {
+     "rank": 14,
+     "score": 8.5,
+     "sourceName": "月付机场推荐榜"
+    }
+   ],
+   "bestFor": "按流量选档、要固定单价的人",
+   "category": "general",
+   "compositeScore": null,
+   "cons": "官网域名没确认",
+   "devices": "未核实",
+   "hasMonthly": true,
+   "hasQuarterly": false,
+   "hasYearly": false,
+   "id": 90,
+   "ipIntro": "VIP1 ¥15/100GB 至 VIP4 ¥120/1000GB",
+   "lineType": "专线",
+   "listAppearances": [
+    {
+     "rank": 5,
+     "score": 8.7,
+     "sourceName": "机场推荐 111 家"
+    }
+   ],
+   "name": "龙猫云",
+   "perGb": 0.15,
+   "priceCny": 15,
+   "priceText": "月付¥15/月 100GB（VIP1）至 ¥120/1000GB（VIP4）；全档 ¥0.15/GB",
+   "pros": "机场推荐 111 家第5名，资料分8.7；全档 ¥0.15/GB",
+   "rankReason": "",
+   "refund": "未核实，下单前需直接问客服",
+   "regions": "",
+   "residential": 0,
+   "riskNote": "价格为11月榜单摘要，下单前以官网结算页为准",
+   "safetyScore": null,
+   "sourceDate": "2026-11 榜单摘要",
+   "sourceName": "机场推荐 111 家",
+   "sourceUrl": "https://jichangk.com/",
+   "tags": [
+    "专线"
+   ],
+   "trafficGb": 100,
    "yearsActive": null
   }
  ],
