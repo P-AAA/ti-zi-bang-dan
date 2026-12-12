@@ -225,9 +225,36 @@ const ALIAS = {
   '微风': '微风网络',
   '无忧': '无忧链接',
   '灵猫': '灵猫网络',
-  'Now加速·家宽机场': 'Now 加速',
+  'Now加速·家宽机场': 'Now 加速', 'Now加速': 'Now 加速',
   '仙路湾': '仙路湾',
 };
+
+// 名称规范化：去空格/分隔符后比较，避免「Now 加速 / Now加速」这类同名异写被当成两家
+function nameKey(name) {
+  return String(name || '').toLowerCase().replace(/[\s·・\-_]/g, '');
+}
+// 供应商去重：规范化名称相同视为同一家，保留字段更全的一条，合并标签与上榜记录
+function dedupeProviders(providers) {
+  const byKeyMap = new Map();
+  const removed = [];
+  const richness = (p) => Object.values(p).filter((v) => v != null && v !== '' && !(Array.isArray(v) && !v.length)).length
+    + (p.allAppearances || []).length + (p.listAppearances || []).length;
+  for (const p of providers) {
+    const key = nameKey(ALIAS[p.name] || p.name);
+    const prev = byKeyMap.get(key);
+    if (!prev) { byKeyMap.set(key, p); continue; }
+    const keep = richness(p) > richness(prev) ? p : prev;
+    const drop = keep === p ? prev : p;
+    keep.tags = [...new Set([...(keep.tags || []), ...(drop.tags || [])])];
+    for (const field of ['allAppearances', 'listAppearances']) {
+      const seen = new Set((keep[field] || []).map((a) => `${a.sourceName}#${a.rank}`));
+      for (const a of drop[field] || []) if (!seen.has(`${a.sourceName}#${a.rank}`)) (keep[field] ||= []).push(a);
+    }
+    byKeyMap.set(key, keep);
+    removed.push(drop.name);
+  }
+  return { providers: [...byKeyMap.values()], removed };
+}
 
 // 综合分重算（文档化近似公式；输入缺失则保留旧分）：
 //   综合分 = 上榜分(50) + 运营分(15) + 性价比分(15) + 安全分(20)
@@ -266,8 +293,12 @@ const SCORED_MAINS = ['jichangx', 'jichangt', 'jichangl', 'jichangk']; // 计入
 
 async function main() {
   const data = JSON.parse(readFileSync(DATA_PATH, 'utf8'));
+  const deduped = dedupeProviders(data.providers);
+  data.providers = deduped.providers;
   const byKey = new Map(data.sourceRankings.map((s) => [s.sourceKey, s]));
   const byName = new Map(data.providers.map((p) => [p.name, p]));
+  const byNorm = new Map(data.providers.map((p) => [nameKey(p.name), p]));
+  const findProvider = (name) => byName.get(ALIAS[name] || name) || byNorm.get(nameKey(ALIAS[name] || name));
   const results = [];
   let okCount = 0;
   const priceChanges = [];
@@ -335,7 +366,7 @@ async function main() {
       if (src.priceOk) {
         for (const e of parsed) {
           const pname = ALIAS[e.name] || e.name;
-          const p = byName.get(pname);
+          const p = findProvider(e.name);
           if (!p) { noticedNew.push(`${e.name}（${rec.sourceName} #${e.rank}，未收录）`); continue; }
           const priceText = e.priceText || '';
           const pr = parsePrice(priceText);
@@ -351,7 +382,7 @@ async function main() {
       } else {
         for (const e of parsed) {
           const pname = ALIAS[e.name] || e.name;
-          if (!byName.get(pname)) noticedNew.push(`${e.name}（${rec.sourceName} #${e.rank}，未收录）`);
+          if (!findProvider(e.name)) noticedNew.push(`${e.name}（${rec.sourceName} #${e.rank}，未收录）`);
         }
       }
     } catch (e) {
@@ -365,7 +396,7 @@ async function main() {
   const entryMap = new Map(); // sourceKey -> Map(name -> entry)
   for (const s of data.sourceRankings) {
     const m = new Map();
-    for (const e of s.entries || []) m.set(ALIAS[e.name] || e.name, e);
+    for (const e of s.entries || []) m.set(nameKey(ALIAS[e.name] || e.name), e);
     entryMap.set(s.sourceKey, m);
   }
   let recomputed = 0, kept = 0;
@@ -374,13 +405,13 @@ async function main() {
     const oldAll = JSON.stringify(p.allAppearances || []);
     const list = [];
     for (const key of SCORED_MAINS) {
-      const e = entryMap.get(key)?.get(p.name);
+      const e = entryMap.get(key)?.get(nameKey(p.name));
       if (e) list.push({ rank: e.rank, score: e.score ?? null, sourceName: byKey.get(key).sourceName });
     }
     const all = [];
     for (const s of data.sourceRankings) {
       if (s.sourceKey === 'gaterank') continue; // GateRank 不计入综合分与统计（见“?”说明）
-      const e = entryMap.get(s.sourceKey)?.get(p.name);
+      const e = entryMap.get(s.sourceKey)?.get(nameKey(p.name));
       if (e) all.push({ rank: e.rank, score: e.score ?? null, sourceName: s.sourceName });
     }
     p.listAppearances = list;
@@ -403,6 +434,7 @@ async function main() {
     priceChanges.length ? `价格更新 ${priceChanges.length} 处：${priceChanges.slice(0, 5).join('；')}${priceChanges.length > 5 ? '…' : ''}` : '无价格变动',
     `综合分重算 ${recomputed} 家、保留 ${kept} 家`,
   ];
+  if (deduped.removed.length) noteParts.push(`去重合并 ${deduped.removed.length} 条重复供应商：${deduped.removed.join('、')}`);
   const failed = results.filter((r) => /失败|跳过|未写回|未能解析/.test(r));
   if (failed.length) noteParts.push(`未写回：${failed.join('；')}`);
   if (noticedNew.length) noteParts.push(`榜单中有但本站未收录的供应商（仅记录，未自动入库）：${[...new Set(noticedNew)].slice(0, 6).join('；')}`);
