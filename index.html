@@ -1423,7 +1423,8 @@ const SEED_DATA = {
    "sourceUrl": "https://gate-rank.com/rankings/all",
    "tags": [
     "住宅IP",
-    "AI"
+    "AI",
+    "家宽IP"
    ],
    "trafficGb": 30,
    "yearsActive": null
@@ -1700,41 +1701,6 @@ const SEED_DATA = {
    "tags": [
     "独享IP",
     "跨境电商"
-   ],
-   "trafficGb": null,
-   "yearsActive": null
-  },
-  {
-   "allAppearances": [],
-   "bestFor": "住宅家宽IP、ChatGPT/Claude重度使用、流媒体风控严苛场景",
-   "category": "residential",
-   "compositeScore": null,
-   "cons": "价格需登录查看；天梯榜综合仅7.1分",
-   "devices": "未公开",
-   "hasMonthly": true,
-   "hasQuarterly": false,
-   "hasYearly": false,
-   "id": 87,
-   "ipIntro": "家宽住宅IP机场，专为ChatGPT、Claude深度使用者及海外流媒体风控严苛场景设计",
-   "lineType": "家宽专线（官网描述“最強純淨家寬專線”）",
-   "listAppearances": [],
-   "name": "Now加速",
-   "perGb": null,
-   "priceCny": 15,
-   "priceText": "GateRank记月付¥15；天梯榜记价格需登录查看，官网描述“最強純淨家寬專線”",
-   "pros": "GateRank全量榜第2名，分数89.10；特色家宽住宅IP，降低封号与限流风险",
-   "rankReason": "",
-   "refund": "",
-   "regions": "香港/台湾（GateRank记录）",
-   "residential": 1,
-   "riskNote": "GateRank第2名但该榜口碑存疑，仅作来源展示，不参与综合榜计分",
-   "safetyScore": 8,
-   "sourceDate": "",
-   "sourceName": "GateRank全量榜",
-   "sourceUrl": "https://gate-rank.com/rankings/all",
-   "tags": [
-    "家宽IP",
-    "住宅IP"
    ],
    "trafficGb": null,
    "yearsActive": null
@@ -3204,13 +3170,13 @@ function renderTags() {
 
 function providerCard(p, rankNo) {
   const apps = (p.listAppearances || []).map((a) => `${esc(a.sourceName)}第${a.rank}名`).join('、');
-  const score = p.compositeScore == null ? '未评分' : p.compositeScore.toFixed(1);
+  const score = p.compositeScore == null ? '未评分' : p.compositeScore.toFixed(1) + ' 分';
   const price = p.priceText || (p.priceCny != null ? `¥${p.priceCny}/月` : '价格未注明');
   return `<div class="card">
     <div class="card-top">
       <span class="rank-badge">#${rankNo}</span>
       <span class="card-name">${esc(p.name)}</span>
-      <span class="score-badge">${score} 分</span>
+      <span class="score-badge">${score}</span>
     </div>
     <div class="card-price"><b>${esc(price)}</b>${p.perGb != null ? ` · 约 ¥${p.perGb}/GB` : ''}${p.trafficGb != null ? ` · ${p.trafficGb}GB/月` : ''}</div>
     <div class="card-reason">${esc(p.rankReason || '')}</div>
