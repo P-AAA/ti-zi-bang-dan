@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T05:00:25Z",
+ "updatedAt": "2026-12-14T05:03:48.050Z",
  "autoRefreshEnabled": true,
  "providers": [
   {
@@ -1054,10 +1054,31 @@
    "yearsActive": 1
   },
   {
-   "allAppearances": [],
+   "allAppearances": [
+    {
+     "rank": 12,
+     "score": 9,
+     "sourceName": "机场通天梯榜"
+    },
+    {
+     "rank": 13,
+     "score": 8.6,
+     "sourceName": "高端机场榜"
+    },
+    {
+     "rank": 12,
+     "score": 8.7,
+     "sourceName": "月付机场推荐榜"
+    },
+    {
+     "rank": 2,
+     "score": null,
+     "sourceName": "魔法上网指南榜单中心"
+    }
+   ],
    "bestFor": "需要原生IP、注重隐私与低调运营、AI工具重度用户、冷门原生节点需求",
    "category": "residential",
-   "compositeScore": null,
+   "compositeScore": 35,
    "cons": "按美元或等值定价，汇率波动影响实际价格；新用户注册时常需要邀请或排队；至多2个在线IP，全家共用不够",
    "devices": "至多2个在线IP",
    "hasMonthly": true,
@@ -1066,7 +1087,13 @@
    "id": 16,
    "ipIntro": "原生IP多，AI和流媒体风控概率低；老牌运营",
    "lineType": "全专线（IPLC专线 + 原生IP）",
-   "listAppearances": [],
+   "listAppearances": [
+    {
+     "rank": 12,
+     "score": 9,
+     "sourceName": "机场通天梯榜"
+    }
+   ],
    "name": "Nexitally（奶昔）",
    "perGb": 0.22,
    "priceCny": 111.87,
@@ -1545,11 +1572,6 @@
      "rank": 5,
      "score": 9.5,
      "sourceName": "机场推荐 76 家"
-    },
-    {
-     "rank": 5,
-     "score": 8.7,
-     "sourceName": "Clash机场排行榜"
     }
    ],
    "name": "大佬云",
@@ -1630,6 +1652,11 @@
      "rank": 14,
      "score": 8.5,
      "sourceName": "月付机场推荐榜"
+    },
+    {
+     "rank": 10,
+     "score": null,
+     "sourceName": "机长CN机场推荐清单"
     }
    ],
    "bestFor": "按流量选档、要固定单价的人",
@@ -1732,7 +1759,7 @@
    "group": "main",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-07T11:09:47.500Z",
+    "lastChecked": "2026-12-14T05:03:24.095Z",
     "note": "本次刷新读到 8 条"
    }
   },
@@ -1820,7 +1847,7 @@
    "group": "main",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-07T11:09:49.154Z",
+    "lastChecked": "2026-12-14T05:03:25.736Z",
     "note": "本次刷新读到 12 条"
    }
   },
@@ -1896,7 +1923,7 @@
    "group": "main",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-07T11:09:50.788Z",
+    "lastChecked": "2026-12-14T05:03:27.365Z",
     "note": "本次刷新读到 10 条"
    }
   },
@@ -1972,7 +1999,7 @@
    "group": "main",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-07T11:09:52.472Z",
+    "lastChecked": "2026-12-14T05:03:29.099Z",
     "note": "本次刷新读到 10 条"
    }
   },
@@ -2102,7 +2129,7 @@
    "group": "other",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-07T11:09:54.116Z",
+    "lastChecked": "2026-12-14T05:03:30.748Z",
     "note": "本次刷新读到 19 条"
    }
   },
@@ -2196,7 +2223,7 @@
    "group": "other",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-07T11:09:55.748Z",
+    "lastChecked": "2026-12-14T05:03:32.370Z",
     "note": "本次刷新读到 13 条"
    }
   },
@@ -2230,7 +2257,7 @@
    "group": "other",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-07T11:09:57.749Z",
+    "lastChecked": "2026-12-14T05:03:34.124Z",
     "note": "仙路湾评测页已读，仙路湾一条已按评测页核对"
    }
   },
@@ -2318,7 +2345,7 @@
    "group": "other",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-07T11:09:59.788Z",
+    "lastChecked": "2026-12-14T05:03:35.846Z",
     "note": "本次刷新读到 12 条"
    }
   },
@@ -2406,7 +2433,7 @@
    "group": "main",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-07T11:10:01.803Z",
+    "lastChecked": "2026-12-14T05:03:37.512Z",
     "note": "本次刷新读到 12 条"
    }
   },
@@ -2596,7 +2623,7 @@
    "group": "main",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-07T11:10:03.447Z",
+    "lastChecked": "2026-12-14T05:03:40.931Z",
     "note": "本次刷新读到 29 条"
    }
   },
@@ -2708,7 +2735,7 @@
    "group": "other",
    "status": {
     "ok": false,
-    "lastChecked": "2026-12-07T11:10:05.040Z",
+    "lastChecked": "2026-12-14T05:03:42.637Z",
     "note": "索引页仅列出 9 个评测链接，少于已收录数，解析不完整，未写回，旧数据保留"
    }
   },
@@ -2718,122 +2745,122 @@
     {
      "name": "大象网络",
      "rank": 1,
-     "score": 94.36,
-     "note": "月付 ¥19；观察 262 天；正常"
+     "score": 94.2,
+     "note": "月付 ¥19；观察 269 天；正常"
     },
     {
      "name": "Now加速·家宽机场",
      "rank": 2,
-     "score": 89.13,
-     "note": "月付 ¥15；观察 205 天；正常"
-    },
-    {
-     "name": "仙路湾",
-     "rank": 3,
-     "score": 86.38,
-     "note": "月付 ¥10；观察 205 天；正常"
-    },
-    {
-     "name": "枫叶Maplerelay",
-     "rank": 4,
-     "score": 86.15,
-     "note": "月付 ¥5；观察 80 天；正常"
+     "score": 89.33,
+     "note": "月付 ¥15；观察 212 天；正常"
     },
     {
      "name": "轻语机场",
-     "rank": 5,
-     "score": 85.34,
-     "note": "月付 ¥10；观察 49 天；正常"
+     "rank": 3,
+     "score": 84.93,
+     "note": "月付 ¥10；观察 56 天；正常"
     },
     {
      "name": "Here云-稳定专线家宽",
+     "rank": 4,
+     "score": 84.91,
+     "note": "月付 ¥25；观察 59 天；正常"
+    },
+    {
+     "name": "枫叶Maplerelay",
+     "rank": 5,
+     "score": 82.72,
+     "note": "月付 ¥5；观察 87 天；正常"
+    },
+    {
+     "name": "仙路湾",
      "rank": 6,
-     "score": 85.02,
-     "note": "月付 ¥25；观察 52 天；正常"
-    },
-    {
-     "name": "锦云",
-     "rank": 7,
-     "score": 83.14,
-     "note": "月付 ¥4.80；观察 176 天；正常"
-    },
-    {
-     "name": "极速Cloud",
-     "rank": 8,
      "score": 82.64,
-     "note": "月付 ¥15；观察 157 天；正常"
-    },
-    {
-     "name": "极速云机场",
-     "rank": 9,
-     "score": 81.91,
-     "note": "月付 ¥15.99；观察 212 天；正常"
-    },
-    {
-     "name": "云界线",
-     "rank": 10,
-     "score": 81.87,
-     "note": "月付 ¥19.88；观察 30 天；正常"
-    },
-    {
-     "name": "可达加速器",
-     "rank": 11,
-     "score": 81.61,
-     "note": "月付 ¥20；观察 186 天；正常"
+     "note": "月付 ¥10；观察 212 天；正常"
     },
     {
      "name": "神行加速",
-     "rank": 12,
-     "score": 80.8,
-     "note": "月付 ¥19.88；观察 30 天；正常"
+     "rank": 7,
+     "score": 82.58,
+     "note": "月付 ¥19.88；观察 37 天；正常"
     },
     {
      "name": "闪电鼠",
-     "rank": 13,
-     "score": 80.3,
-     "note": "月付 ¥19.88；观察 35 天；正常"
+     "rank": 8,
+     "score": 82.35,
+     "note": "月付 ¥19.88；观察 42 天；正常"
     },
     {
-     "name": "鲤云",
-     "rank": 14,
-     "score": 79.68,
-     "note": "月付 ¥4；观察 129 天；正常"
+     "name": "锦云",
+     "rank": 9,
+     "score": 82.28,
+     "note": "月付 ¥4.80；观察 183 天；正常"
+    },
+    {
+     "name": "极速云机场",
+     "rank": 10,
+     "score": 82.01,
+     "note": "月付 ¥15.99；观察 219 天；正常"
     },
     {
      "name": "秒秒云",
-     "rank": 15,
-     "score": 79.53,
-     "note": "月付 ¥7.20；观察 174 天；正常"
+     "rank": 11,
+     "score": 81.91,
+     "note": "月付 ¥6；观察 181 天；正常"
     },
     {
-     "name": "九云",
-     "rank": 16,
-     "score": 78.89,
-     "note": "月付 ¥6；观察 90 天；正常"
-    },
-    {
-     "name": "熊猫cloud",
-     "rank": 17,
-     "score": 78.86,
-     "note": "月付 ¥4.80；观察 132 天；正常"
-    },
-    {
-     "name": "大佬云",
-     "rank": 18,
-     "score": 78.47,
-     "note": "月付 ¥19.99；观察 30 天；正常"
-    },
-    {
-     "name": "小明Cloud",
-     "rank": 19,
-     "score": 78.45,
-     "note": "月付 ¥3；观察 24 天；正常"
+     "name": "可达加速器",
+     "rank": 12,
+     "score": 81.58,
+     "note": "月付 ¥20；观察 193 天；正常"
     },
     {
      "name": "榴莲云机场",
+     "rank": 13,
+     "score": 80.77,
+     "note": "月付 ¥24；观察 37 天；正常"
+    },
+    {
+     "name": "熊猫cloud",
+     "rank": 14,
+     "score": 80.56,
+     "note": "月付 ¥4.80；观察 139 天；正常"
+    },
+    {
+     "name": "鲤云",
+     "rank": 15,
+     "score": 80,
+     "note": "月付 ¥4；观察 136 天；正常"
+    },
+    {
+     "name": "AVEE VPN",
+     "rank": 16,
+     "score": 79.31,
+     "note": "月付 ¥9.70；观察 46 天；正常"
+    },
+    {
+     "name": "九云",
+     "rank": 17,
+     "score": 78.96,
+     "note": "月付 ¥6；观察 97 天；正常"
+    },
+    {
+     "name": "小明Cloud",
+     "rank": 18,
+     "score": 76.69,
+     "note": "月付 ¥3；观察 31 天；正常"
+    },
+    {
+     "name": "杏花云",
+     "rank": 19,
+     "score": 76.33,
+     "note": "月付 ¥3；观察 176 天；正常"
+    },
+    {
+     "name": "一号cloud",
      "rank": 20,
-     "score": 77.69,
-     "note": "月付 ¥24；观察 30 天；正常"
+     "score": 75.69,
+     "note": "月付 ¥5；观察 63 天；正常"
     }
    ],
    "method": "全量机场榜单，按分数排名；含状态、月付、观察时长、服务能力（支付/客户端/地区/年付/TG群）与测评报告；资料变更经OpenTimestamps核验",
@@ -2844,7 +2871,7 @@
    "group": "other",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-07T11:10:06.884Z",
+    "lastChecked": "2026-12-14T05:03:44.538Z",
     "note": "本次刷新读到 20 条"
    }
   },
@@ -2950,12 +2977,19 @@
    "group": "other",
    "status": {
     "ok": false,
-    "lastChecked": "2026-12-07T11:10:08.974Z",
+    "lastChecked": "2026-12-14T05:03:46.548Z",
     "note": "该站返回停放页，全文无榜单内容，已跳过，旧数据保留"
    }
   }
  ],
  "refreshLog": [
+  {
+   "id": 14,
+   "createdAt": "2026-12-14T05:03:48.050Z",
+   "trigger": "manual",
+   "status": "success",
+   "note": "本次刷新读到 11/13 个来源；无价格变动；综合分重算 1 家、保留 28 家；未写回：mofa：仅读到 9 个评测链接，解析不完整，未写回；jichangcn：停放页、无榜单内容，跳过，旧数据保留；榜单中有但本站未收录的供应商（仅记录，未自动入库）：WgetCloud（机场通天梯榜 #9，未收录）；CyberGuard（机场推荐 111 家 #3，未收录）；EdgeNova（机场推荐 111 家 #10，未收录）；瑶瑶领先（翻墙岛产品线横评 #2，未收录）；Cyberguard（翻墙岛产品线横评 #5，未收录）；酷酷云（翻墙岛产品线横评 #6，未收录）"
+  },
   {
    "id": 13,
    "createdAt": "2026-12-07T11:10:10.475Z",
@@ -3017,13 +3051,6 @@
    "id": 5,
    "note": "已开始重新读取各榜单来源页，完成后榜单会自动更新",
    "status": "started",
-   "trigger": "manual"
-  },
-  {
-   "createdAt": "2026-12-02T13:36:47.500Z",
-   "id": 4,
-   "note": "本次手动刷新读到全部13个页面：机场X、机场通天梯榜、机场推荐76家、机场推荐111家、翻墙岛横评、高端机场榜、住宅/家宽指南、跨进通仙路湾评测、月付榜、GateRank、Clash机场榜、魔法上网指南、机长CN；写回12条来源榜单与21家机场的价格、周期、线路与风险信息，无页面读不到。",
-   "status": "success",
    "trigger": "manual"
   }
  ]
