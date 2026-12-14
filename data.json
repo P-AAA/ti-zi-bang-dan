@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": "2026-12-14T08:50:20.303Z",
+ "updatedAt": "2026-12-14T08:54:58.546Z",
  "autoRefreshEnabled": true,
  "methodology": "只收录有真实监测数据的机场；推广推荐榜单（机场X、天梯榜等靠返佣排行）一律不用。硬筛：GateRank 有监测分 + 状态正常 + 支持 Clash 通用订阅。",
  "providers": [
@@ -31,6 +31,8 @@
     "status": "正常",
     "lastProbe": "2026-12-13"
    },
+   "panelProbe": null,
+   "communityReports180d": 0,
    "regions": "香港、台湾、日本、新加坡、美国、韩国、英国、德国、土耳其、印度、印度尼西亚、泰国、菲律宾、马来西亚、越南、澳大利亚、法国、意大利、荷兰、南非、西班牙、阿联酋",
    "tags": [
     "晚高峰稳定",
@@ -84,6 +86,8 @@
    },
    "watch": null,
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 1,
    "regions": "香港、台湾、澳门、日本、新加坡、美国、韩国、英国、土耳其、印度尼西亚、泰国、马来西亚、越南、荷兰",
    "tags": [
     "IEPL专线",
@@ -95,7 +99,7 @@
     "高端路线"
    ],
    "ipIntro": "30天可用率 100% · 中位延迟 330.06ms · 下载 179.11Mbps · 失败率 0% · 健康记录 30天",
-   "rankReason": "GateRank 监测第 2 名 · 33 个节点 · 观察 211 天 · 支持 Clash 通用订阅",
+   "rankReason": "GateRank 监测第 2 名 · 33 个节点 · 观察 211 天 · 支持 Clash 通用订阅 · ⚠ 社区近180天异常反馈 1 条（用户投稿，非确认跑路）",
    "listAppearances": [
     {
      "rank": 2,
@@ -139,6 +143,8 @@
    },
    "watch": null,
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 0,
    "regions": "香港、台湾、日本、新加坡、美国、韩国、英国、德国、土耳其、印度尼西亚、泰国、菲律宾、马来西亚、越南、澳大利亚、加拿大",
    "tags": [
     "赠送emby",
@@ -193,6 +199,8 @@
    },
    "watch": null,
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 0,
    "regions": "香港、台湾、澳门、日本、新加坡、美国、韩国、英国、德国、土耳其、印度尼西亚、泰国、马来西亚、越南、荷兰",
    "tags": [
     "IEPL专线",
@@ -246,6 +254,8 @@
    },
    "watch": null,
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 0,
    "regions": "香港、台湾、日本、新加坡、美国、英国、德国",
    "tags": [
     "长期稳定",
@@ -296,6 +306,8 @@
    },
    "watch": null,
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 0,
    "regions": "香港、台湾、日本、新加坡、美国",
    "tags": [
     "新入榜",
@@ -347,6 +359,8 @@
    },
    "watch": null,
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 0,
    "regions": "香港、台湾、日本、新加坡、美国",
    "tags": [
     "新入榜",
@@ -404,6 +418,8 @@
     "peakLatencyMs": null
    },
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 1,
    "regions": "香港、台湾、日本、新加坡、美国",
    "tags": [
     "高端路线",
@@ -411,7 +427,7 @@
     "性价比高"
    ],
    "ipIntro": "30天可用率 100% · 中位延迟 452.57ms · 下载 161.03Mbps · 失败率 0% · 健康记录 3天",
-   "rankReason": "GateRank 监测第 9 名 · 24 个节点 · 观察 182 天 · 支持 Clash 通用订阅 · 机场监测交叉分 47.2（可用节点 45/117）",
+   "rankReason": "GateRank 监测第 9 名 · 24 个节点 · 观察 182 天 · 支持 Clash 通用订阅 · 机场监测交叉分 47.2（可用节点 45/117） · ⚠ 社区近180天异常反馈 1 条（用户投稿，非确认跑路）",
    "listAppearances": [
     {
      "rank": 9,
@@ -464,6 +480,8 @@
     "status": "正常",
     "lastProbe": "2026-12-13"
    },
+   "panelProbe": null,
+   "communityReports180d": 0,
    "regions": "香港、台湾、日本、新加坡、美国",
    "tags": [
     "长期稳定",
@@ -515,6 +533,8 @@
    },
    "watch": null,
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 0,
    "regions": "香港、台湾、日本、新加坡、美国",
    "tags": [
     "新入榜",
@@ -566,6 +586,8 @@
    },
    "watch": null,
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 1,
    "regions": "香港、台湾、日本、新加坡、美国",
    "tags": [
     "高端路线",
@@ -573,7 +595,7 @@
     "新手友好"
    ],
    "ipIntro": "30天可用率 100% · 中位延迟 521.31ms · 下载 145.32Mbps · 失败率 0% · 健康记录 30天",
-   "rankReason": "GateRank 监测第 14 名 · 34 个节点 · 观察 138 天 · 支持 Clash 通用订阅",
+   "rankReason": "GateRank 监测第 14 名 · 34 个节点 · 观察 138 天 · 支持 Clash 通用订阅 · ⚠ 社区近180天异常反馈 1 条（用户投稿，非确认跑路）",
    "listAppearances": [
     {
      "rank": 14,
@@ -617,6 +639,8 @@
    },
    "watch": null,
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 0,
    "regions": "香港、台湾、日本、新加坡、美国",
    "tags": [
     "长期稳定",
@@ -667,6 +691,8 @@
    },
    "watch": null,
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 0,
    "regions": "香港、日本、新加坡、美国、韩国、荷兰",
    "tags": [
     "长期稳定",
@@ -717,6 +743,8 @@
    },
    "watch": null,
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 0,
    "regions": "香港、台湾、日本、新加坡、美国",
    "tags": [
     "长期稳定",
@@ -767,6 +795,8 @@
    },
    "watch": null,
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 0,
    "regions": "香港、台湾、日本、新加坡、美国",
    "tags": [
     "新入榜",
@@ -818,6 +848,8 @@
    },
    "watch": null,
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 0,
    "regions": "香港、台湾、日本、新加坡、美国",
    "tags": [
     "长期稳定",
@@ -868,6 +900,8 @@
    },
    "watch": null,
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 0,
    "regions": "香港、台湾、日本、新加坡、美国",
    "tags": [
     "长期稳定",
@@ -918,6 +952,8 @@
    },
    "watch": null,
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 0,
    "regions": "香港、台湾、日本、新加坡、美国",
    "tags": [
     "长期稳定",
@@ -968,6 +1004,8 @@
    },
    "watch": null,
    "siteProbe": null,
+   "panelProbe": null,
+   "communityReports180d": 0,
    "regions": "香港、台湾、日本、新加坡、美国",
    "tags": [
     "观察中"
@@ -1005,7 +1043,7 @@
    "biasNote": "入驻商家需付测试/数据采集费，停付可隐藏分数（故无分者一律不入榜）；站内含推广链接，监测点地区/运营商与计算口径未完全公开。监测数据可参考，不能当唯一依据，买前月付试水。",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-14T08:50:20.303Z",
+    "lastChecked": "2026-12-14T08:54:58.524Z",
     "note": "读到 84 家，硬筛入榜 19 家"
    },
    "entries": [
@@ -1019,7 +1057,7 @@
      "name": "Now加速·家宽机场",
      "rank": 2,
      "score": 89.33,
-     "note": "GateRank 监测第 2 名 · 33 个节点 · 观察 211 天 · 支持 Clash 通用订阅"
+     "note": "GateRank 监测第 2 名 · 33 个节点 · 观察 211 天 · 支持 Clash 通用订阅 · ⚠ 社区近180天异常反馈 1 条（用户投稿，非确认跑路）"
     },
     {
      "name": "轻语机场",
@@ -1055,7 +1093,7 @@
      "name": "锦云",
      "rank": 9,
      "score": 82.28,
-     "note": "GateRank 监测第 9 名 · 24 个节点 · 观察 182 天 · 支持 Clash 通用订阅 · 机场监测交叉分 47.2（可用节点 45/117）"
+     "note": "GateRank 监测第 9 名 · 24 个节点 · 观察 182 天 · 支持 Clash 通用订阅 · 机场监测交叉分 47.2（可用节点 45/117） · ⚠ 社区近180天异常反馈 1 条（用户投稿，非确认跑路）"
     },
     {
      "name": "秒秒云",
@@ -1073,7 +1111,7 @@
      "name": "熊猫cloud",
      "rank": 14,
      "score": 80.56,
-     "note": "GateRank 监测第 14 名 · 34 个节点 · 观察 138 天 · 支持 Clash 通用订阅"
+     "note": "GateRank 监测第 14 名 · 34 个节点 · 观察 138 天 · 支持 Clash 通用订阅 · ⚠ 社区近180天异常反馈 1 条（用户投稿，非确认跑路）"
     },
     {
      "name": "鲤云",
@@ -1135,7 +1173,7 @@
    "biasNote": "仅覆盖 9 家，站内有广告位；节点口径与 GateRank 不同，两边分数不能直接比较。",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-14T08:50:20.303Z",
+    "lastChecked": "2026-12-14T08:54:58.545Z",
     "note": "读到 9 家"
    },
    "entries": [
@@ -1205,7 +1243,7 @@
    "biasNote": "测的是官网不是节点；机场名链接带归因标记。官网正常不代表节点好用。",
    "status": {
     "ok": true,
-    "lastChecked": "2026-12-14T08:50:20.303Z",
+    "lastChecked": "2026-12-14T08:54:58.545Z",
     "note": "读到 31 家"
    },
    "entries": [
@@ -1396,9 +1434,411 @@
      "note": "社区有反馈待观察（建议先买月付试水） · 末次探测 2026-12-13"
     }
    ]
+  },
+  {
+   "sourceKey": "tizilab",
+   "sourceName": "梯子实验室面板拨测（交叉信号）",
+   "group": "other",
+   "sourceUrl": "https://tizilab.cc/jiance/",
+   "sourceDate": "2026-12-14",
+   "method": "每约30分钟从海外检测点请求28家机场官网/用户面板公开接口，记录可达状态与持续时长。本站只作交叉信号，与入榜者重叠时在卡片标注。",
+   "biasNote": "测的是面板不是节点，海外检测点易被面板风控批量拦截，无法访问≠跑路≠大陆不能用；该站另有测评排名，全站返佣情况未核实，故不取其排名。",
+   "status": {
+    "ok": true,
+    "lastChecked": "2026-12-14T08:54:58.545Z",
+    "note": "读到 28 家"
+   },
+   "entries": [
+    {
+     "name": "飞猫云",
+     "rank": 1,
+     "score": null,
+     "note": "无法访问 · 已持续 270 分钟"
+    },
+    {
+     "name": "微风网络",
+     "rank": 2,
+     "score": null,
+     "note": "无法访问 · 已持续 390 分钟"
+    },
+    {
+     "name": "暮光网络",
+     "rank": 3,
+     "score": null,
+     "note": "无法访问 · 已持续 1290 分钟"
+    },
+    {
+     "name": "星岛梦",
+     "rank": 4,
+     "score": null,
+     "note": "无法访问 · 已持续 360 分钟"
+    },
+    {
+     "name": "光速云",
+     "rank": 5,
+     "score": null,
+     "note": "无法访问 · 已持续 390 分钟"
+    },
+    {
+     "name": "无忧",
+     "rank": 6,
+     "score": null,
+     "note": "检测受限"
+    },
+    {
+     "name": "灵动云",
+     "rank": 7,
+     "score": null,
+     "note": "无法访问 · 已持续 1290 分钟"
+    },
+    {
+     "name": "Sogo云",
+     "rank": 8,
+     "score": null,
+     "note": "检测受限"
+    },
+    {
+     "name": "宇宙云",
+     "rank": 9,
+     "score": null,
+     "note": "正常"
+    },
+    {
+     "name": "一翻云",
+     "rank": 10,
+     "score": null,
+     "note": "正常"
+    },
+    {
+     "name": "二猫云",
+     "rank": 11,
+     "score": null,
+     "note": "正常"
+    },
+    {
+     "name": "唯兔云",
+     "rank": 12,
+     "score": null,
+     "note": "无法访问 · 已持续 390 分钟"
+    },
+    {
+     "name": "U1S1",
+     "rank": 13,
+     "score": null,
+     "note": "无法访问 · 已持续 390 分钟"
+    },
+    {
+     "name": "灵猫",
+     "rank": 14,
+     "score": null,
+     "note": "无法访问 · 已持续 390 分钟"
+    },
+    {
+     "name": "闪跃",
+     "rank": 15,
+     "score": null,
+     "note": "检测受限"
+    },
+    {
+     "name": "飞为",
+     "rank": 16,
+     "score": null,
+     "note": "检测受限"
+    },
+    {
+     "name": "跨界",
+     "rank": 17,
+     "score": null,
+     "note": "无法访问 · 已持续 390 分钟"
+    },
+    {
+     "name": "边缘节点",
+     "rank": 18,
+     "score": null,
+     "note": "正常"
+    },
+    {
+     "name": "速界",
+     "rank": 19,
+     "score": null,
+     "note": "正常"
+    },
+    {
+     "name": "快狸",
+     "rank": 20,
+     "score": null,
+     "note": "正常"
+    },
+    {
+     "name": "极连云",
+     "rank": 21,
+     "score": null,
+     "note": "无法访问 · 已持续 390 分钟"
+    },
+    {
+     "name": "全球云",
+     "rank": 22,
+     "score": null,
+     "note": "无法访问 · 已持续 390 分钟"
+    },
+    {
+     "name": "光年梯",
+     "rank": 23,
+     "score": null,
+     "note": "无法访问 · 已持续 390 分钟"
+    },
+    {
+     "name": "梯子云",
+     "rank": 24,
+     "score": null,
+     "note": "无法访问 · 已持续 1290 分钟"
+    },
+    {
+     "name": "浪网",
+     "rank": 25,
+     "score": null,
+     "note": "无法访问 · 已持续 1290 分钟"
+    },
+    {
+     "name": "飞V",
+     "rank": 26,
+     "score": null,
+     "note": "正常"
+    },
+    {
+     "name": "隐形人",
+     "rank": 27,
+     "score": null,
+     "note": "无法访问 · 已持续 1290 分钟"
+    },
+    {
+     "name": "可信云",
+     "rank": 28,
+     "score": null,
+     "note": "正常"
+    }
+   ]
+  },
+  {
+   "sourceKey": "limbopro",
+   "sourceName": "limbopro 社区跑路反馈（风险信号）",
+   "group": "other",
+   "sourceUrl": "https://github.com/limbopro/Paolujichang/issues",
+   "sourceDate": "2026-12-14",
+   "method": "社区用户在 GitHub Issues 投稿机场异常/疑似跑路（仓库禁广告）。本站只统计近180天标题提及入榜者的条数作风险提示。",
+   "biasNote": "单条投稿是用户单方反馈，未经核实，不等于确认跑路；无反馈也不等于安全。",
+   "status": {
+    "ok": true,
+    "lastChecked": "2026-12-14T08:54:58.546Z",
+    "note": "近180天反馈 138 条"
+   },
+   "entries": [
+    {
+     "name": "一翻云疑似跑路",
+     "rank": 1,
+     "score": null,
+     "note": "2026-12-14"
+    },
+    {
+     "name": "edge-X频繁超时",
+     "rank": 2,
+     "score": null,
+     "note": "2026-12-14"
+    },
+    {
+     "name": "全球云疑似跑路",
+     "rank": 3,
+     "score": null,
+     "note": "2026-12-14"
+    },
+    {
+     "name": "灵龙云疑似跑路",
+     "rank": 4,
+     "score": null,
+     "note": "2026-12-12"
+    },
+    {
+     "name": "飞鸟云疑似跑路",
+     "rank": 5,
+     "score": null,
+     "note": "2026-12-11"
+    },
+    {
+     "name": "U1S1，Linux客户端完全无法使用",
+     "rank": 6,
+     "score": null,
+     "note": "2026-12-10"
+    },
+    {
+     "name": "速蜂swift-bee机场疑似跑路",
+     "rank": 7,
+     "score": null,
+     "note": "2026-12-07"
+    },
+    {
+     "name": "天行DPN 疑似跑路",
+     "rank": 8,
+     "score": null,
+     "note": "2026-12-06"
+    },
+    {
+     "name": "iNetS",
+     "rank": 9,
+     "score": null,
+     "note": "2026-12-05"
+    },
+    {
+     "name": "Tspeedcat",
+     "rank": 10,
+     "score": null,
+     "note": "2026-12-04"
+    },
+    {
+     "name": "二猫云，完全无法使用，刚下单爆大雷！！！！！！",
+     "rank": 11,
+     "score": null,
+     "note": "2026-12-03"
+    },
+    {
+     "name": "fastlink再次崩溃，windows客户端无法使用",
+     "rank": 12,
+     "score": null,
+     "note": "2026-12-03"
+    },
+    {
+     "name": "",
+     "rank": 13,
+     "score": null,
+     "note": "2026-12-01"
+    },
+    {
+     "name": "魔法喵（mofmiao）",
+     "rank": 14,
+     "score": null,
+     "note": "2026-11-30"
+    },
+    {
+     "name": "魔法喵疑似跑路",
+     "rank": 15,
+     "score": null,
+     "note": "2026-11-29"
+    },
+    {
+     "name": "坤坤云",
+     "rank": 16,
+     "score": null,
+     "note": "2026-11-27"
+    },
+    {
+     "name": "LiltPupu 千速喵",
+     "rank": 17,
+     "score": null,
+     "note": "2026-11-25"
+    },
+    {
+     "name": "naikocloud",
+     "rank": 18,
+     "score": null,
+     "note": "2026-11-25"
+    },
+    {
+     "name": "光速云机场",
+     "rank": 19,
+     "score": null,
+     "note": "2026-11-25"
+    },
+    {
+     "name": "sb流量光，他妈第三方订阅不能用还他妈不给退钱，真是你吗出生",
+     "rank": 20,
+     "score": null,
+     "note": "2026-11-24"
+    },
+    {
+     "name": "速界",
+     "rank": 21,
+     "score": null,
+     "note": "2026-11-23"
+    },
+    {
+     "name": "XFLTD 养鸡场",
+     "rank": 22,
+     "score": null,
+     "note": "2026-11-23"
+    },
+    {
+     "name": "西部数据WESTDATA风控账号，直接删除服务，工单反馈后直接删号",
+     "rank": 23,
+     "score": null,
+     "note": "2026-11-22"
+    },
+    {
+     "name": "红叶机场",
+     "rank": 24,
+     "score": null,
+     "note": "2026-11-22"
+    },
+    {
+     "name": "安妮office（原ANYLAND）节点全红，官网无法连接",
+     "rank": 25,
+     "score": null,
+     "note": "2026-11-22"
+    },
+    {
+     "name": "花云风控账号，直接删除服务",
+     "rank": 26,
+     "score": null,
+     "note": "2026-11-21"
+    },
+    {
+     "name": "[断线预警] LinkCube（绿叶机场）全面断流，连谷歌都无法连接",
+     "rank": 27,
+     "score": null,
+     "note": "2026-11-19"
+    },
+    {
+     "name": "伪装多出口，全天高频暴毙的骗子 速界机场",
+     "rank": 28,
+     "score": null,
+     "note": "2026-11-19"
+    },
+    {
+     "name": "星岛梦已无可用节点",
+     "rank": 29,
+     "score": null,
+     "note": "2026-11-19"
+    },
+    {
+     "name": "flyintpro全线路超时",
+     "rank": 30,
+     "score": null,
+     "note": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "sourceKey": "greatfire",
+   "sourceName": "GreatFire 众包实测（未并入评分）",
+   "group": "other",
+   "sourceUrl": "https://cc.greatfire.org/en/",
+   "sourceDate": "2026-12-14",
+   "method": "用户在浏览器实际运行下载测速/延迟/稳定性测试，近60天中位数排名，覆盖740个工具（大陆排名54个）。与本站入榜者重叠极少，本站仅标注其存在，不并入评分。",
+   "biasNote": "自愿众包样本，工具名自填、客户端与服务混杂，稳定性是图片加载完整率不等于可用率；其自有产品 GreatFireVPN 也在排名内。",
+   "status": {
+    "ok": true,
+    "lastChecked": "2026-12-14T08:54:58.546Z",
+    "note": "深挖核实于 2026-12-14，未程序化并入"
+   },
+   "entries": []
   }
  ],
  "refreshLog": [
+  {
+   "id": 17,
+   "createdAt": "2026-12-14T08:54:58.546Z",
+   "trigger": "manual",
+   "status": "success",
+   "note": "GateRank 全量榜 84/84 家（2026-12-14）；机场监测交叉 9 家；跨进通官网探测 31 家；梯子实验室面板拨测 28 家；limbopro 近180天社区反馈 138 条；硬筛入榜 19 家（排除无监测分 59、风险 0、不支持Clash订阅 6）"
+  },
   {
    "id": 16,
    "createdAt": "2026-12-14T08:50:20.303Z",
@@ -1461,13 +1901,6 @@
    "trigger": "manual",
    "status": "success",
    "note": "本次刷新读到 11/13 个来源；无价格变动；综合分重算 0 家、保留 27 家；未写回：mofa：仅读到 9 个评测链接，解析不完整，未写回；jichangcn：停放页、无榜单内容，跳过，旧数据保留；榜单中有但本站未收录的供应商（仅记录，未自动入库）：WgetCloud（机场通天梯榜 #9，未收录）；Nexitally（机场通天梯榜 #12，未收录）；大佬云（机场推荐 76 家 #5，未收录）；跨界云（机场推荐 76 家 #9，未收录）；CyberGuard（机场推荐 111 家 #3，未收录）；龙猫云（机场推荐 111 家 #5，未收录）"
-  },
-  {
-   "id": 7,
-   "createdAt": "2026-12-05T03:01:12.306Z",
-   "trigger": "manual",
-   "status": "success",
-   "note": "本次刷新读到 11/13 个来源；价格更新 1 处：宇宙云 月付价 14.9→25 / 120GB（机场X榜单）；综合分重算 5 家、保留 22 家；未写回：mofa：仅读到 9 个评测链接，解析不完整，未写回；jichangcn：抓取失败（TypeError: terminated），旧数据保留；榜单中有但本站未收录的供应商（仅记录，未自动入库）：WgetCloud（机场通天梯榜 #9，未收录）；Nexitally（机场通天梯榜 #12，未收录）；大佬云（机场推荐 76 家 #5，未收录）；跨界云（机场推荐 76 家 #9，未收录）；CyberGuard（机场推荐 111 家 #3，未收录）；龙猫云（机场推荐 111 家 #5，未收录）"
   }
  ]
 }
